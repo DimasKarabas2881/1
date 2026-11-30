@@ -1,0 +1,10 @@
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_uwu"
+		texturefile = "gfx/texticons/uwu_texticon.dds"
+		legacy_lazy_load = no
+	}
+
+
+}

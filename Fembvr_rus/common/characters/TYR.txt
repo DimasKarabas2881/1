@@ -1,0 +1,15 @@
+characters={
+	TYR_Luka={
+		name = "Luka"
+		portraits={
+			civilian={
+				large="gfx/leaders/TYR/portrait_luka.png"
+			}
+		}
+		country_leader={
+			ideology=lovelies
+			traits={  }
+			expire="1965.1.1.1"
+		}
+	}
+}

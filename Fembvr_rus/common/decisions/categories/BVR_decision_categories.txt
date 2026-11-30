@@ -1,0 +1,68 @@
+BVR_cuteness = {
+
+	icon = GFX_decision_cute_icon
+
+	picture = GFX_decision_cute
+
+	allowed = {
+		has_government = adorablex
+	}
+
+	priority = {
+		base = 100
+	}
+
+}
+
+BVR_femboy_russia = {
+
+	icon = GFX_decision_cute_icon
+
+	picture = GFX_decision_femboy_russia
+
+	allowed = {
+		tag = BVR
+	}
+
+	priority = {
+		base = 90
+	}
+}
+
+BVR_cute_comrades = {
+	icon = GFX_decision_cute_icon
+
+	picture = GFX_decision_cute
+
+	allowed = {
+		OR = {
+			tag = PAT
+			tag = BVR
+			tag = TYR
+		}
+	}
+
+	priority = {
+		base = 90
+	}
+}
+
+PAT_holy_order = {
+	icon = GFX_decision_cute_icon
+
+	picture = GFX_decision_cute
+
+	allowed = {
+		tag = PAT
+		has_government = adorablex
+	}
+
+	priority = {
+		base = 90
+	}
+}
+
+
+
+
+

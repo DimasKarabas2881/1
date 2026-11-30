@@ -1,0 +1,1392 @@
+ideas = {
+
+	country = {
+
+		# Russia - Bavaria Ideas
+
+		BVR_russian_bribes = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = SOV
+				NOT = {
+					has_war_with = SOV
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+
+		BVR_financing_kiev_assembly = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				NOT = {
+					country_exists = PAT
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				political_power_gain = -0.15
+			}
+		}
+
+		# Germany - Bavaria Ideas
+
+		BVR_gazillion_dollars = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+				NOT = {
+					has_war_with = GER
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.20
+			}
+		}
+
+		BVR_kaiser_wilhelm = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+				NOT = {
+					has_war_with = GER
+				}
+			}
+			
+			picture = fwilhelm
+			
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.05
+				political_advisor_cost_factor = -0.15
+			}
+		}
+
+		BVR_kaiser_felix = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+				NOT = {
+					has_war_with = GER
+				}
+			}
+			
+			picture = kaiser_felix
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.10
+				war_support_factor = 0.05
+				political_advisor_cost_factor = -0.05
+				adorablex_drift = 0.01
+			}
+		}
+
+		BVR_german_ecnomic_cooperation = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+				NOT = {
+					has_war_with = GER
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				research_speed_factor = 0.03
+				political_power_gain = -0.15
+			}
+		}
+
+		#New German Empire Version of Previous Idea
+		BVR_german_ecnomic_cooperation_0 = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = BVR
+				BVR = {
+					has_idea = BVR_german_ecnomic_cooperation
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				research_speed_factor = 0.03
+				political_power_gain = -0.15
+			}
+		}
+
+		BVR_wurttemberg_exports = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+				NOT = {
+					has_war_with = GER
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_max_efficiency_factor = -0.05
+			}
+		}
+
+		BVR_wurttemberg_imports = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = BVR
+				NOT = {
+					has_war_with = BVR
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		BVR_tribute_to_germany = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+				NOT = {
+					has_war_with = GER
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.15
+			}
+		}
+
+		BVR_tribute_from_bavaria = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = BVR
+				NOT = {
+					has_war_with = BVR
+				}
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+		}
+
+
+
+
+
+
+		# Regular Ideas
+
+		BVR_merchant_council_0 = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				has_government = adorablex
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.10
+				political_power_gain = -0.20
+				trade_opinion_factor = 0.20
+			}
+		}
+
+		BVR_merchant_council_1 = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				has_government = adorablex
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.10
+				political_power_gain = -0.20
+				trade_opinion_factor = 0.20
+				stability_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+
+		BVR_best_trade_deal_in_the_history_of_trade_deals = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.10
+				trade_opinion_factor = 0.20
+				production_speed_buildings_factor = 0.20
+			}
+		}
+
+		BVR_merchant_council_2 = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				has_government = adorablex
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_gain = -0.20
+				trade_opinion_factor = 0.20
+				production_factory_efficiency_gain_factor = 0.02
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		BVR_merchant_council_3 = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				has_government = adorablex
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+				political_power_gain = -0.20
+				trade_opinion_factor = 0.20
+				production_factory_efficiency_gain_factor = 0.02
+				production_factory_max_efficiency_factor = 0.05
+				stability_factor = 0.05
+				research_speed_factor = 0.05
+			}
+		}
+
+		BVR_intervention_in_german_affairs = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				country_exists = GER
+
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.10
+			}
+
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.40
+			}
+		}
+
+		BVR_last_defense = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				has_war = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				war_support_factor = 0.30
+			}
+
+			targeted_modifier = {
+				tag = GER
+				defense_bonus_against = 0.65
+				attack_bonus_against = 0.30
+			}
+		}
+
+		BVR_rupprecht = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = rupprecht
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.10
+			}
+		}
+
+		BVR_missing_king = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = rupprecht_gone
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.10
+				political_power_cost = 0.25
+				army_morale_factor = -0.05
+			}
+		}
+
+		BVR_gender_equality = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.02
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		BVR_trade_unions = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.10
+				consumer_goods_factor = 0.025
+				production_factory_max_efficiency_factor = 0.035
+			}
+		}
+
+		BVR_femboy_immigration = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				monthly_population = 0.35
+				stability_factor = -0.10
+				research_speed_factor = 0.05
+			}
+		}
+
+		enforcing_femboyvarian_standards = {
+
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = 0.05
+				generate_wargoal_tension = -1.00
+				war_support_factor = 0.10
+			}
+		}
+	
+		BVR_femboy_nation = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			picture = femboynation
+			
+			removal_cost = -1
+			
+			modifier = {
+				surrender_limit = 0.5
+				war_support_factor = -0.10
+				stability_factor = 0.05
+			}
+		}
+
+		BVR_tyrol_uprising = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				TYR = {
+					has_war_with = AUS
+				}
+			}
+			
+			picture = femboynation
+			
+			removal_cost = -1
+			
+			modifier = {
+				send_volunteer_divisions_required = -0.60
+				send_volunteers_tension = -1.00
+				send_volunteer_factor = 0.50
+			}
+		}
+		
+		BVR_nazi_influence = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				fascism_drift = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		
+		BVR_kaiser_influence = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				neutrality_drift = 0.05
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		
+		BVR_femboy_militias = {
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				recruitable_population = 0.02
+				war_support_factor = 0.05
+				recon_factor = 0.02
+			}
+		}
+
+		BVR_a_powerless_regent = {
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.50
+			}
+		}
+
+		BVR_genius_femboys = {
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				research_speed_factor = 0.05
+			}
+		}
+		
+		BVR_mass_skirt = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = skirtprod
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.03
+				industrial_capacity_factory = 0.05
+				army_speed_factor = 0.05
+			}
+		}
+
+		BVR_mass_skirt_state = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = skirtprod
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = -0.06
+				industrial_capacity_factory = 0.07
+				political_power_gain = -0.10
+				army_speed_factor = 0.05
+			}
+		}
+		
+		#####Cuteness LEVELS#####
+		
+		BVR_low = {
+
+			picture = cutelow
+			
+			allowed = {
+				always = no
+			}
+
+			available = {
+				check_variable = { ROOT.cuteness < 15 }
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.10
+				political_power_factor = -0.25
+				army_attack_factor = 0.05
+				army_defence_factor = 0.
+				adorablex_drift = -0.02
+			}
+
+			on_remove = {
+				if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 84 }
+					}
+					add_ideas = BVR_high
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 64 }
+					}
+					add_ideas = BVR_above_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 34 }
+					}
+					add_ideas = BVR_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 14 }
+					}
+					add_ideas = BVR_below_average
+				}
+				else = {
+					add_ideas = BVR_low
+				}
+			}
+		}
+		
+		BVR_below_average = {
+
+			picture = cutebel
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				check_variable = { ROOT.cuteness > 14 }
+				check_variable = { ROOT.cuteness < 35 }
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.05
+				political_power_factor = -0.15
+				army_attack_factor = 0.025
+				army_defence_factor = 0.025
+				adorablex_drift = -0.01
+			}
+
+			on_remove = {
+				if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 84 }
+					}
+					add_ideas = BVR_high
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 64 }
+					}
+					add_ideas = BVR_above_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 34 }
+					}
+					add_ideas = BVR_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 14 }
+					}
+					add_ideas = BVR_below_average
+				}
+				else = {
+					add_ideas = BVR_low
+				}
+			}
+		}
+		
+		BVR_average = {
+
+			picture = cuteave
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				check_variable = { ROOT.cuteness > 34 }
+				check_variable = { ROOT.cuteness < 65 }
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+			
+			}
+
+			on_remove = {
+				if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 84 }
+					}
+					add_ideas = BVR_high
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 64 }
+					}
+					add_ideas = BVR_above_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 34 }
+					}
+					add_ideas = BVR_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 14 }
+					}
+					add_ideas = BVR_below_average
+				}
+				else = {
+					add_ideas = BVR_low
+				}
+			}
+		}
+		
+		BVR_above_average = {
+
+			picture = cuteabove
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				check_variable = { ROOT.cuteness > 64 }
+				check_variable = { ROOT.cuteness < 85 }
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.10
+				compliance_growth = 0.05
+				adorablex_drift = 0.01
+			}
+
+			on_remove = {
+				if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 84 }
+					}
+					add_ideas = BVR_high
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 64 }
+					}
+					add_ideas = BVR_above_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 34 }
+					}
+					add_ideas = BVR_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 14 }
+					}
+					add_ideas = BVR_below_average
+				}
+				else = {
+					add_ideas = BVR_low
+				}
+			}
+		}
+		
+		BVR_high = {
+
+			picture = cutehigh
+			
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				check_variable = { ROOT.cuteness > 84 }
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_factor = 0.20
+				compliance_growth = 0.10
+				adorablex_drift = 0.01
+			}
+
+			on_remove = {
+				if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 84 }
+					}
+					add_ideas = BVR_high
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 64 }
+					}
+					add_ideas = BVR_above_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 34 }
+					}
+					add_ideas = BVR_average
+				}
+				else_if = {
+					limit = {
+						check_variable = { ROOT.cuteness > 14 }
+					}
+					add_ideas = BVR_below_average
+				}
+				else = {
+					add_ideas = BVR_low
+				}
+			}
+		}
+
+		# Felix
+
+		enforced_cuteness_standards =  {
+
+			allowed = {
+				always = no
+			}
+
+			picture = femboy_generic
+
+			available = {
+				has_government = adorablex
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				adorablex_drift = 0.02
+				political_power_gain = -0.20
+			}
+		}
+
+		# Sock Tiers
+
+		BVR_socks_1 =  {
+
+			allowed = {
+				always = no
+			}
+
+			picture = socks_icon
+
+			available = {
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.025
+				stability_factor = 0.025
+			}
+		}
+
+		BVR_socks_2 =  {
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+			}
+
+			picture = socks_icon
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.10
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+
+		BVR_socks_3 =  {
+
+			allowed = {
+				always = no
+			}
+
+			picture = socks_icon
+
+			available = {
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.07
+				production_factory_max_efficiency_factor = 0.05
+				stability_factor = 0.05
+				army_org_factor = 0.05
+			}
+		}
+
+		BVR_socks_4 =  {
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+			}
+
+			picture = socks_icon
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.10
+				production_factory_max_efficiency_factor = 0.07
+				stability_factor = 0.05
+				army_org_factor = 0.08
+				refit_speed = 0.10
+				equipment_conversion_speed = 0.10
+				army_speed_factor = 0.10
+			}
+		}
+
+		BVR_socks_5 =  {
+
+			allowed = {
+				always = no
+			}
+
+			picture = socks_icon
+
+			available = {
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.07
+				production_factory_efficiency_gain_factor = 0.13
+				production_factory_max_efficiency_factor = 0.10
+				stability_factor = -0.10
+				army_org_factor = 0.12
+				refit_speed = 0.10
+				equipment_conversion_speed = 0.10
+				army_speed_factor = 0.10
+				army_attack_factor = 0.10
+				recruitable_population = 0.02
+			}
+		}
+
+		BVR_socks_6 =  {
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+			}
+
+			picture = femboy_generic
+			
+			allowed_civil_war = {
+				always = yes
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.12
+				production_factory_efficiency_gain_factor = 0.13
+				production_factory_max_efficiency_factor = 0.10
+				stability_factor = -0.25
+				army_org_factor = 0.15
+				refit_speed = 0.10
+				equipment_conversion_speed = 0.10
+				army_speed_factor = 0.15
+				army_attack_factor = 0.20
+				recruitable_population = 0.02
+			}
+		}
+
+		BVR_socks_7 =  {
+
+			allowed = {
+				always = no
+			}
+
+			available = {
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.17
+				production_factory_efficiency_gain_factor = 0.13
+				production_factory_max_efficiency_factor = 0.10
+				stability_factor = -0.35
+				army_org_factor = 0.20
+				refit_speed = 0.10
+				equipment_conversion_speed = 0.10
+				army_speed_factor = 0.30
+				army_attack_factor = 0.30
+				recruitable_population = 0.02
+			}
+		}
+	}
+
+	# TECHNOLOGY
+	tank_manufacturer = { 
+		
+		designer = yes
+		
+		big_boy_armor = {
+
+			
+			allowed = {
+				OR = {
+					original_tag = BVR
+					original_tag = TYR
+					original_tag = PAT
+				}
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { heavy_tank_manufacturer }
+
+			ai_will_do = {
+				factor = 5
+			}
+
+		}
+		
+		turret_high_plating = {
+
+			
+			allowed = {
+				OR = {
+					original_tag = BVR
+					original_tag = TYR
+					original_tag = PAT
+				}
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { fast_tank_manufacturer }
+			
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+		fashionable_skirts = {
+
+			picture = GER_MAN
+			
+			allowed = {
+				OR = {
+					original_tag = BVR
+					original_tag = TYR
+					original_tag = PAT
+				}
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { medium_tank_manufacturer }
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+
+	}
+}

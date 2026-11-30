@@ -1,0 +1,671 @@
+﻿l_russian:
+
+# Generic
+
+CUTE_modern_fashion:0 "Современная мода"
+CUTE_modern_fashion_desc:0 "Мужская и женская одежда тридцатых годов выглядит НЕКРАСИВО. Нам стоит поменять свой стиль, приняв нечто более современное."
+
+CUTE_ramp_up_production:0 "Нарастить производство"
+CUTE_ramp_up_production_desc:0 ""
+CUTE_prodcution_tooltip_1:0 "§1Когда мы разработаем носочки нового уровня, мы сможем обеспечивать ими как военных, так и простых граждан, не имеющих возможности получить их непосредственно на фабрике.§!"
+
+CUTE_expand_the_sowing_complex:0 "Расширить ткацкие фабрики"
+CUTE_expand_the_sowing_complex_desc:0 ""
+
+CUTE_ensure_excellent_quality:0 "Обеспечить высокое качество"
+CUTE_ensure_excellent_quality_desc:0 ""
+CUTE_prodcution_tooltip_2:0 "§1Носочки нового уровня будут гораздо удобнее своих предшественников — они будут приносить радость тем, благодаря чему в нашей стране будет меньше недовольных властью.§!"
+
+CUTE_tier_II_socks:0 "Носочки II уровня"
+CUTE_tier_II_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+CUTE_experimental_fabric:0 "Экспериментальная ткань"
+CUTE_experimental_fabric_desc:0 ""
+CUTE_prodcution_tooltip_3:0 "§1Носочки нового уровня будут производиться из экспериментальной ткани, улучшающей продуктивность рабочих.§!"
+
+CUTE_bullet_proof_bows:0 "Пуленепробиваемые галстуки-бабочки"
+CUTE_bullet_proof_bows_desc:0 ""
+CUTE_prodcution_tooltip_4:0 "§1Носочки нового уровня будут идти в комплекте с пуленепробиваемыми галстуками-бабочками, дающими дополнительную защиту.§!"
+
+CUTE_cheap_as_dirt:0 "Дешевле пареной репы"
+CUTE_cheap_as_dirt_desc:0 ""
+CUTE_prodcution_tooltip_5:0 "§1Носочки нового уровня будут производиться по упрощённому варианту, благодаря чему эффективность производства улучшится.§!"
+
+CUTE_tier_III_socks:0 "Носочки III уровня"
+CUTE_tier_III_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+CUTE_performance_enhancing_fiber:0 "Стимулирующие волокна"
+CUTE_performance_enhancing_fiber_desc:0 ""
+CUTE_prodcution_tooltip_6:0 "§1Носочки нового уровня будут улучшать скорость ходьбы и эффективность производства.§!"
+
+CUTE_increased_enemy_distraction:0 "Функция отвлечения врага"
+CUTE_increased_enemy_distraction_desc:0 ""
+CUTE_prodcution_tooltip_7:0 "§1Носочки нового уровня будут обладать способностью отвлекать врага, приковывая его внимание к себе в течение очень долгого времени.§!"
+more_cute_production_decision_tooltip:0 "Выбрал £GFX_decision_icon_small §YНарастить производство Милоты§!"
+more_cute_production_decision_tooltip_1:0 "Выбрал £GFX_decision_icon_small §YОбъединить симпатяшные войска§!"
+more_cute_production_decision_tooltip_2:0 "Выбрал £GFX_decision_icon_small §YСоздать совершеннейший розовый цвет§!"
+
+CUTE_built_in_autopilot:0 "Встроенный автопилот"
+CUTE_built_in_autopilot_desc:0 ""
+CUTE_prodcution_tooltip_8:0 "§1Носочки нового уровня будут обладать способностью автоходьбы, благодаря чему солдаты будут идти в бой буквально.§!"
+
+CUTE_tier_IV_socks:0 "Носочки IV уровня"
+CUTE_tier_IV_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+CUTE_immortality_charm:0 "Неугасимое очарование"
+CUTE_immortality_charm_desc:0 ""
+CUTE_prodcution_tooltip_9:0 "§1Носочки нового уровня будут замедлять процесс старения, помогая тем самым сохранять молодость после тридцати.§!"
+
+CUTE_shapeshifting_enhancements:0 "Функция изменения формы"
+CUTE_shapeshifting_enhancements_desc:0 ""
+CUTE_prodcution_tooltip_10:0 "§1Носочки нового уровня будут обладать способностью трансформироваться, помогая тем самым выполнять поставленные задачи.§!"
+
+CUTE_cognitive_enhancer:0 "Улучшение познания"
+CUTE_cognitive_enhancer_desc:0 ""
+CUTE_prodcution_tooltip_11:0 "§1Носочки нового уровня будут развивать познавательные способности, тем самым улучшая боевые навыки и трудовые качества.§!"
+
+CUTE_tier_V_socks:0 "Носочки V уровня"
+CUTE_tier_V_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+CUTE_built_in_rocket_launcher:0 "Встроенный гранатомёт"
+CUTE_built_in_rocket_launcher_desc:0 ""
+CUTE_prodcution_tooltip_12:0 "§1Носочки нового уровня будут снабжены встроенными гранатомётами — на случай, если надо уничтожить врагов Баварии.§!"
+
+CUTE_infinite_storage:0 "Бесконечное хранилище"
+CUTE_infinite_storage_desc:0 ""
+CUTE_prodcution_tooltip_13:0 "§1Носочки нового уровня будут обладать способностью хранить бесконечное количество вещей, не теряя при этом свою привлекательность.§!"
+
+CUTE_flight_capabilities:0 "Возможность летать"
+CUTE_flight_capabilities_desc:0 ""
+CUTE_prodcution_tooltip_14:0 "§1Носочки нового уровня будут наделены экспериментальной военной технологией, позволяющей летать.§!"
+
+CUTE_tier_VI_socks:0 "Носочки VI уровня"
+CUTE_tier_VI_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+CUTE_plasma_field:0 "Поле плазмы"
+CUTE_plasma_field_desc:0 ""
+CUTE_prodcution_tooltip_15:0 "§1Носочки последнего уровня будут вооружены несколькими башнями, способными оставлять поле плазмы вокруг себя.§!"
+
+CUTE_infinite_comfort:0 "Нескончаемое удобство"
+CUTE_infinite_comfort_desc:0 ""
+CUTE_prodcution_tooltip_16:0 "§1Носочки последнего уровня будут доставлять нескончаемое удовольствие, ранее недоступное человечеству.§!"
+
+CUTE_teleportation_chip:0 "Чип телепортации"
+CUTE_teleportation_chip_desc:0 ""
+CUTE_prodcution_tooltip_17:0 "§1Носочки последнего уровня позволят телепортироваться на короткие расстояния.§!"
+
+CUTE_tier_VII_socks:0 "Носочки VII уровня"
+CUTE_tier_VII_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков последнего уровня!"
+
+ CUTE_bavarian_militarism:0 "Милый милитаризм"
+ CUTE_bavarian_militarism_desc:0 ""
+
+ CUTE_smarter_than_we_seem:0 "Мы умнее, чем кажется"
+
+ CUTE_tour_buses:0 "Туристические автобусы"
+ CUTE_tour_buses_desc:0 ""
+
+ CUTE_plan_for_perrfection:0 "План по достижению совер-р-ршенства"
+ CUTE_plan_for_perrfection_desc:0 ""
+
+ CUTE_force_people_to_do_stuff:0 "Заставить людей заняться кое-чем"
+ CUTE_force_people_to_do_stuff_desc:0 ""
+
+ CUTE_support:0 "Роты поддержки"
+ CUTE_support_desc:0 ""
+
+ CUTE_arty_research:0 "Сверкающие пушки"
+ CUTE_arty_research_desc:0 ""
+
+ CUTE_a_lesson_in_theory:0 "Обучение теории"
+ CUTE_a_lesson_in_theory_desc:0 ""
+
+ CUTE_supremacy_of_skirts:0 "Превосходство юбочек"
+ CUTE_supremacy_of_skirts_desc:0 ""
+
+ CUTE_supremacy_of_sparkles:0 "Превосходство блёсточек"
+ CUTE_supremacy_of_sparkles_desc:0 ""
+
+ smarter_than_we_seem:0 "Мы умнее, чем кажется"
+ smarter_than_we_seem_desc:0 ""
+
+ CUTE_empower_the_assembly:0 "Дать больше полномочий Законодательному собранию"
+ CUTE_empower_the_assembly_desc:0 ""
+
+ CUTE_hideris_victory:0 "Победа Хидери"
+ CUTE_hideris_victory_desc:0 ""
+
+ CUTE_establish_trade_unions:0 "Учредить профсоюзы"
+ CUTE_establish_trade_unions_desc:0 ""
+
+ CUTE_abolish_the_monarchy:0 "Упразднить монархию"
+ CUTE_abolish_the_monarchy_desc:0 ""
+
+ CUTE_erase_german_influence:0 "Избавиться от влияния Германии"
+ CUTE_erase_german_influence_desc:0 ""
+
+ CUTE_declare_neutrality:0 "Объявить нейтралитет"
+ CUTE_declare_neutrality_desc:0 ""
+
+ CUTE_support_femboy_immigration:0 "Поддержать иммиграцию фембоев"
+ CUTE_support_femboy_immigration_desc:0 ""
+
+ CUTE_the_femboy_front:0 "Женственный фронт"
+ CUTE_the_femboy_front_desc:0 ""
+
+ CUTE_modify_the_bavarian_plan:0 "Усовершенствовать Баварский план"
+ CUTE_modify_the_bavarian_plan_desc:0 ""
+
+ CUTE_break_the_chains:0 "Сломить оковы"
+ CUTE_break_the_chains_desc:0 ""
+
+ CUTE_a_quick_purge:0 "Репрессии по-быстрому"
+ CUTE_a_quick_purge_desc:0 ""
+
+ CUTE_the_flying_femboys:0 "Летим!"
+ CUTE_the_flying_femboys_desc:0 ""
+
+ CUTE_rebuild_the_airfields:0 "Отремонтировать аэродромы"
+ CUTE_rebuild_the_airfields_desc:0 ""
+
+ CUTE_interception_insanity:0 "Повёрнутость на перехватах"
+ CUTE_interception_insanity_desc:0 ""
+
+ CUTE_boom:0 "Бум"
+ CUTE_boom_desc:0 ""
+
+ CUTE_a_navy_with_no_ships:0 "Флот без кораблей"
+ CUTE_a_navy_with_no_ships_desc:0 ""
+
+ CUTE_university_of_flying:0 "Университет лётного дела"
+ CUTE_university_of_flying_desc:0 ""
+
+ CUTE_advanced_research:0 "Передовые разработки"
+ CUTE_advanced_research_desc:0 ""
+
+ CUTE_steal_recreational_planes:0 "Украсть самолёты для досуга"
+ CUTE_steal_recreational_planes_desc:0 ""
+
+ CUTE_the_flying_femboy_concert:0 "Фембой-концерт в небе"
+ CUTE_the_flying_femboy_concert_desc:0 ""
+
+ CUTE_oceans_exists:0 "Океаны существуют"
+ CUTE_oceans_exists_desc:0 ""
+
+ CUTE_throw_someone_into_the_water:0 "Скинуть кого-нибудь в воду"
+ CUTE_throw_someone_into_the_water_desc:0 ""
+
+ CUTE_figure_out_what_ships_are_good:0 "Понять, какие корабли годятся"
+ CUTE_figure_out_what_ships_are_good_desc:0 ""
+
+ CUTE_explosions:0 "Взрывы"
+ CUTE_explosions_desc:0 ""
+
+ CUTE_rule_the_waves:0 "Править морями"
+ CUTE_rule_the_waves_desc:0 ""
+
+ CUTE_protect_sock_trade_routes:0 "Защитить торговлю носочками"
+ CUTE_protect_sock_trade_routes_desc:0 ""
+
+# Bavaria
+
+BVR_modern_fashion:0 "Современная мода"
+BVR_modern_fashion_desc:0 "Мужская и женская одежда тридцатых годов выглядит НЕКРАСИВО. Нам стоит поменять свой стиль, приняв нечто более современное."
+
+BVR_ramp_up_production:0 "Нарастить производство"
+BVR_ramp_up_production_desc:0 ""
+BVR_prodcution_tooltip_1:0 "§1Когда мы разработаем носочки нового уровня, мы сможем обеспечивать ими как военных, так и простых граждан, не имеющих возможности получить их непосредственно на фабрике.§!"
+
+BVR_expand_the_sowing_complex:0 "Расширить ткацкие фабрики"
+BVR_expand_the_sowing_complex_desc:0 ""
+
+BVR_ensure_excellent_quality:0 "Обеспечить высокое качество"
+BVR_ensure_excellent_quality_desc:0 ""
+BVR_prodcution_tooltip_2:0 "§1Носочки нового уровня будут гораздо удобнее своих предшественников — они будут приносить радость, благодаря чему в нашей стране будет меньше недовольных властью.§!"
+
+BVR_tier_II_socks:0 "Носочки II уровня"
+BVR_tier_II_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!!"
+
+BVR_experimental_fabric:0 "Экспериментальная ткань"
+BVR_experimental_fabric_desc:0 ""
+BVR_prodcution_tooltip_3:0 "§1Носочки нового уровня будут производиться из экспериментальной ткани, улучшающей продуктивность рабочих.§!"
+
+BVR_bullet_proof_bows:0 "Пуленепробиваемые галстуки-бабочки"
+BVR_bullet_proof_bows_desc:0 ""
+BVR_prodcution_tooltip_4:0 "§1Носочки нового уровня будут идти в комплекте с пуленепробиваемыми галстуками-бабочками, дающими дополнительную защиту.§!"
+
+BVR_cheap_as_dirt:0 "Дешевле пареной репы"
+BVR_cheap_as_dirt_desc:0 ""
+BVR_prodcution_tooltip_5:0 "§1Носочки нового уровня будут производиться по упрощённому варианту, благодаря чему эффективность производства улучшится.§!"
+
+BVR_tier_III_socks:0 "Носочки III уровня"
+BVR_tier_III_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+BVR_performance_enhancing_fiber:0 "Стимулирующие волокна"
+BVR_performance_enhancing_fiber_desc:0 ""
+BVR_prodcution_tooltip_6:0 "§1Носочки нового уровня будут улучшать скорость ходьбы и эффективность производства.§!"
+
+BVR_increased_enemy_distraction:0 "Функция отвлечения врага"
+BVR_increased_enemy_distraction_desc:0 ""
+BVR_prodcution_tooltip_7:0 "§1Носочки нового уровня будут обладать способностью отвлекать врага, приковывая его внимание к себе в течение очень долгого времени.§!"
+
+BVR_built_in_autopilot:0 "Встроенный автопилот"
+BVR_built_in_autopilot_desc:0 ""
+BVR_prodcution_tooltip_8:0 "§1Носочки нового уровня будут обладать способностью автоходьбы, благодаря чему солдаты будут идти в бой буквально.§!"
+
+BVR_tier_IV_socks:0 "Носочки IV уровня"
+BVR_tier_IV_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+BVR_immortality_charm:0 "Неугасимое очарование"
+BVR_immortality_charm_desc:0 ""
+BVR_prodcution_tooltip_9:0 "§1Носочки нового уровня будут замедлять процесс старения, помогая тем самым сохранять молодость после тридцати.§!"
+
+BVR_shapeshifting_enhancements:0 "Функция изменения формы"
+BVR_shapeshifting_enhancements_desc:0 ""
+BVR_prodcution_tooltip_10:0 "§1Носочки нового уровня будут обладать способностью трансформироваться, помогая тем самым выполнять поставленные задачи.§!"
+
+BVR_cognitive_enhancer:0 "Улучшение познания"
+BVR_cognitive_enhancer_desc:0 ""
+BVR_prodcution_tooltip_11:0 "§1Носочки нового уровня будут развивать познавательные способности, тем самым улучшая боевые навыки и трудовые качества.§!"
+
+BVR_tier_V_socks:0 "Носочки V уровня"
+BVR_tier_V_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+BVR_built_in_rocket_launcher:0 "Встроенный гранатомёт"
+BVR_built_in_rocket_launcher_desc:0 ""
+BVR_prodcution_tooltip_12:0 "§1Носочки нового уровня будут снабжены встроенными гранатомётами — на случай, если надо уничтожить врагов Баварии.§!"
+
+BVR_infinite_storage:0 "Бесконечное хранилище"
+BVR_infinite_storage_desc:0 ""
+BVR_prodcution_tooltip_13:0 "§1Носочки нового уровня будут обладать способностью хранить бесконечное количество вещей, не теряя при этом свою привлекательность.§!"
+
+BVR_flight_capabilities:0 "Возможность летать"
+BVR_flight_capabilities_desc:0 ""
+BVR_prodcution_tooltip_14:0 "§1Носочки нового уровня будут наделены экспериментальной военной технологией, позволяющей летать.§!"
+
+BVR_tier_VI_socks:0 "Носочки VI уровня"
+BVR_tier_VI_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков нового уровня!"
+
+BVR_plasma_field:0 "Поле плазмы"
+BVR_plasma_field_desc:0 ""
+BVR_prodcution_tooltip_15:0 "§1Носочки последнего уровня будут вооружены несколькими башнями, способными оставлять поле плазмы вокруг себя.§!"
+
+BVR_infinite_comfort:0 "Нескончаемое удобство"
+BVR_infinite_comfort_desc:0 ""
+BVR_prodcution_tooltip_16:0 "§1Носочки последнего уровня будут доставлять нескончаемое удовольствие, ранее недоступное человечеству.§!"
+
+BVR_teleportation_chip:0 "Чип телепортации"
+BVR_teleportation_chip_desc:0 ""
+BVR_prodcution_tooltip_17:0 "§1Носочки последнего уровня позволят телепортироваться на короткие расстояния.§!"
+
+BVR_tier_VII_socks:0 "Носочки VII уровня"
+BVR_tier_VII_socks_desc:0 "Пора применять накопленные нами знания и опыт для разработки носочков последнего уровня!"
+
+
+
+BVR_the_first_munich_concert:0 "Первый Мюнхенский концерт"
+BVR_the_first_munich_concert_desc:0 "Для управления нашей молодой страной было сформировано Законодательное собрание, но этого недостаточно. Мы должны организовать большой концерт, на котором мы поднимем вопрос о том, как нам обустроить свою страну, — как завещал сам Феликс."
+
+BVR_the_second_munich_concert:0 "Второй Мюнхенский концерт"
+BVR_the_second_munich_concert_desc:0 "Мы провели свой первый концерт, но на этом не стоит останавливаться. Нам надо вновь выступить с обращением к народу."
+
+BVR_the_third_munich_concert:0 "Третий Мюнхенский концерт"
+BVR_the_third_munich_concert_desc:0 "Нам нужно обратиться к народу в третий, последний раз: так мы сможем окончательно укрепить нашу идентичность и сформировать правительство!"
+
+BVR_the_closed_doors_concerto:0 "Закрытый концерт"
+BVR_the_closed_doors_concerto_desc:0 "Обращаться к народу — скучное занятие. Вместо этого мы проведём тайное совещание, на котором будем строить планы по захвату мира!"
+
+BVR_the_path_to_freedom:0 "Путь к свободе"
+BVR_the_path_to_freedom_desc:0 ""
+
+BVR_the_prime_femboy:0 "Идеальный мужчина"
+BVR_the_prime_femboy_desc:0 ""
+
+BVR_our_royal_birthright:0 "Верховный регент"
+BVR_our_royal_birthright_desc:0 ""
+
+BVR_close_the_pink_gates:0 "Закрыть Розовые врата"
+BVR_close_the_pink_gates_desc:0 ""
+
+BVR_enforced_cuteness_standards:0 "Обязательные стандарты Милоты"
+BVR_enforced_cuteness_standards_desc:0 ""
+
+BVR_state_controlled_skirt_production:0 "Государственное производство юбочек"
+BVR_state_controlled_skirt_production_desc:0 ""
+
+BVR_fortify_the_north:0 "Укрепить Север"
+BVR_fortify_the_north_desc:0 ""
+
+BVR_dissolve_the_assembly:0 "Распустить Законодательное собрание"
+BVR_dissolve_the_assembly_desc:0 ""
+
+BVR_son_of_the_king:0 "Сын короля"
+BVR_son_of_the_king_desc:0 ""
+BVR_son_of_the_king_desc_tooltip:0 "Феликсу нужно познать все азы правления, чтобы стать §Yнастоящим правителем§! и привести Баварию к победе методами §Yдипломатии§!!"
+
+BVR_a_lesson_in_etiquette:0 "Обучение этикету"
+BVR_a_lesson_in_etiquette_desc:0 ""
+
+BVR_a_lesson_in_cleanliness:0 "Обучение чистоте"
+BVR_a_lesson_in_cleanliness_desc:0 ""
+
+BVR_a_lesson_in_courtship:0 "Обучение ухаживанию"
+BVR_a_lesson_in_courtship_desc:0 ""
+
+BVR_the_grand_ball:0 "Грандиозный бал"
+BVR_the_grand_ball_desc:0 ""
+
+BVR_a_little_practice:0 "Немного практики"
+BVR_a_little_practice_desc:0 ""
+BVR_a_little_practice_tooltip:0 "§1Этот навык может пригодиться не только для улучшения отношений.§!"
+
+BVR_dealing_with_father:0 "Разобраться с отцом"
+BVR_dealing_with_father_desc:0 ""
+
+BVR_one_state_to_rule_them_all:0 "Неограниченная власть!"
+BVR_one_state_to_rule_them_all_desc:0 ""
+BVR_one_state_to_rule_them_all_tooltip:0 "Чтобы добиться победы над бесчисленными толпами врагов, нужно перестроить §Yполитику§! и §Yпромышленность§! государства!"
+
+BVR_cuteness_in_the_classroom:0 "Милота на уроках"
+BVR_cuteness_in_the_classroom_desc:0 ""
+
+BVR_the_pink_decree:0 "Розовый указ"
+BVR_the_pink_decree_desc:0 ""
+
+BVR_secure_the_resources:0 "Обеспечить охрану ресурсов"
+BVR_secure_the_resources_desc:0 ""
+
+BVR_a_better_autarky:0 "Лучшая автаркия"
+BVR_a_better_autarky_desc:0 ""
+
+BVR_the_bavarian_plan:0 "Баварский план"
+BVR_the_bavarian_plan_desc:0 ""
+
+BVR_of_men_and_women:0 "Из мужчин и женщин"
+BVR_of_men_and_women_desc:0 ""
+
+BVR_the_best_diplomacy:0 "Неодипломатия"
+BVR_the_best_diplomacy_desc:0 ""
+BVR_the_best_diplomacy_tooltip:0 "Открывает £GFX_decision_icon_small §Yрешение§!, дающее доступ к интерфейсу свиданий."
+
+BVR_raise_the_militia:0 "Мобилизовать ополчение"
+BVR_raise_the_militia_desc:0 ""
+
+BVR_the_pink_empire:0 "Розовая власть"
+BVR_the_pink_empire_desc:0 ""
+
+ BVR_the_path_to_freedom:0 "Наш путь к свободе"
+ BVR_the_path_to_freedom_desc:0 ""
+ 
+ BVR_first_bavarian_elections:0 "Первые Всебаварские выборы"
+ BVR_first_bavarian_elections_desc:0 ""
+
+ BVR_the_flame:0 "Защитить Пламя"
+ BVR_the_flame_desc:0 ""
+
+ BVR_rewrite_the_constitution:0 "Переписать Конституцию"
+ BVR_rewrite_the_constitution_desc:0 ""
+
+ BVR_unite_europe_with_love:0 "Объединить Европу любовью"
+ BVR_unite_europe_with_love_desc:0 ""
+
+ BVR_unite_europe_with_strength:0 "Объединить Европу силой"
+ BVR_unite_europe_with_strength_desc:0 ""
+
+ BVR_our_future:0 "Наше будущее"
+ BVR_our_future_desc:0 ""
+
+ BVR_the_central_economy:0 "Централизованная экономика"
+ BVR_the_central_economy_desc:0 ""
+
+ BVR_dreams_of_a_united_republic:0 "Мечты о единой республике"
+ BVR_dreams_of_a_united_republic_desc:0 ""
+
+ BVR_plan_the_unification:0 "Создать план по объединению"
+ BVR_plan_the_unification_desc:0 ""
+
+ BVR_rig_the_elections:0 "Испытание огнём"
+ BVR_rig_the_elections_desc:0 ""
+
+ BVR_a_fair_election:0 "Честные выборы"
+ BVR_a_fair_election_desc:0 ""
+
+ BVR_united_once_more:0 "Вновь вместе"
+ BVR_united_once_more_desc:0 ""
+
+ BVR_further_expansion_plans:0 "Планы по дальнейшему расширению"
+ BVR_further_expansion_plans_desc:0 ""
+
+ BVR_austrian_question:0 "Чешский вопрос"
+ BVR_austrian_question_desc:0 ""
+
+ BVR_austrian_elections:0 "Выборы по объединению Чехословакии"
+ BVR_austrian_elections_desc:0 ""
+
+ BVR_permission_to_use_force:0 "Вторгнуться в Чехословакию"
+ BVR_permission_to_use_force_desc:0 ""
+
+ BVR_democracy_for_europe:0 "Демократия — Европе"
+ BVR_democracy_for_europe_desc:0 ""
+
+ BVR_union_of_cuteness:0 "Союз Милоты"
+ BVR_union_of_cuteness_desc:0 ""
+
+ BVR_eastern_expansion:0 "Расширение на Восток"
+ BVR_eastern_expansion_desc:0 ""
+
+ BVR_western_expansion:0 "Расширение на Запад"
+ BVR_western_expansion_desc:0 ""
+
+ BVR_polish_guarantees:0 "Гарантии в обмен на Данциг"
+ BVR_polish_guarantees_desc:0 ""
+
+ BVR_baltic_membership:0 "Предоставить членство странам Балтии"
+ BVR_batic_membership_desc:0 ""
+
+ BVR_czechoslovakian_question:0 "Чехословацкий вопрос"
+ BVR_czechoslovakian_question_desc:0 ""
+
+ BVR_lowlands_membership:0 "Предоставить членство странам Бенилюкса"
+ BVR_lowlands_membership_DEF:0 ""
+
+ BVR_tyrol_offer:0 "Тироль в обмен на союз?"
+ BVR_tyrol_offer_desc:0 ""
+
+ BVR_bavaria_our_beloved:0 "Наша любимая Бавария"
+ BVR_bavaria_our_beloved_desc:0 ""
+
+ BVR_arsenal_of_cuteness:0 "Арсенал Милоты"
+ BVR_arsenal_of_cuteness_desc:0 ""
+
+ BVR_a_unified_nation:0 "Объединённая страна"
+ BVR_a_unified_nation_desc:0 ""
+
+ BVR_tyrol_uprising:0 "Тирольское восстание"
+
+ BVR_strike_at_germany:0 "Напасть на Германию"
+ BVR_strike_at_germany_desc:0 ""
+ BVR_strike_at_germany_tooltip:0 "Шесть §Gпехотных дивизий с 14-ой шириной фронта§! появятся в Мюнхене!"
+
+ BVR_a_nation_at_war:0 "Страна, погрязшая в войне"
+ BVR_a_nation_at_war_desc:0 ""
+
+ BVR_a_trial_of_cuteness:0 "Суд Милоты"
+ BVR_a_trial_of_cuteness_desc:0 ""
+
+ BVR_expand_the_crowns_power:0 "Дать Короне больше власти"
+ BVR_expand_the_crowns_power_desc:0 ""
+
+ BVR_renovate_neuschwanstein:0 "Фембойшванштейн"
+ BVR_renovate_neuschwanstein_desc:0 ""
+
+ BVR_call_the_round_table:0 "Призвать Круглый стол"
+ BVR_call_the_round_table_desc:0 ""
+
+ BVR_the_lord_selection_protcols:0 "Правила выбора владыки Стола"
+ BVR_the_lord_selection_protcols_desc:0 ""
+ BVR_the_lord_selection_protcols_tooltip:0 "Процесс выбора владыки Стола будет проходить лучше."
+
+ BVR_kightly_training:0 "Подготовка рыцарей"
+ BVR_kightly_training_desc:0 ""
+ BVR_kightly_training_tooltip:0 "Дивизии Королевской гвардии будут получать отличную подготовку."
+
+ BVR_raise_the_royal_guard:0 "Мобилизовать Королевскую гвардию"
+ BVR_raise_the_royal_guard_desc:0 ""
+ BVR_raise_the_royal_guard_tooltip:0 "Три §Gдивизии Королевской гвардии§! появится в Мюнхене!"
+
+ BVR_modern_chivalry:0 "Современное рыцарство"
+ BVR_modern_chivalry_desc:0 ""
+
+ BVR_the_merchants_council:0 "Торговый совет"
+ BVR_the_merchants_council_desc:0 ""
+
+ BVR_fair_market_standards:0 "Высокие рыночные стандарты"
+ BVR_fair_market_standards_desc:0 ""
+ BVR_fair_market_standards_tooltip:0 "Учреждение Торгового совета увеличит стабильность и темпы исследования."
+
+ BVR_establish_trading_unions:0 "Учредить профсоюзы"
+ BVR_establish_trading_unions_desc:0 ""
+ BVR_establish_trading_unions_tooltip:0 "Учреждение Торгового совета увеличит эффективность производства, но мы утратим скидку на производство товаров народного потребления."
+
+ BVR_rebuild_old_castle:0 "Восстановить старые замки"
+ BVR_rebuild_old_castle_desc:0 ""
+ BVR_rebuild_old_castle_tooltip:0 "Приблизит нас к получению статуса Королевства!"
+
+ BVR_the_castle_inspection_commission:0 "Комиссия по инспекции замков"
+ BVR_the_castle_inspection_commission_desc:0 ""
+ BVR_the_castle_inspection_commission_tooltip:0 "Уменьшит нагрузку от восстановления замков."
+
+ BVR_stronger_than_steel:0 "Крепче стали"
+ BVR_stronger_than_steel_desc:0 ""
+
+ BVR_the_kingdom_of_femboyvaria:0 "Королевство Бавария"
+ BVR_the_kingdom_of_femboyvaria_desc:0 ""
+
+ BVR_ensure_a_smooth_transition:0 "Обеспечить мягкий переход"
+ BVR_ensure_a_smooth_transition_desc:0 ""
+ BVR_ensure_a_smooth_transition_tooltip:0 "Мы потеряем меньше стабильности, когда мы примем статус королевства."
+ 
+ BVR_prepare_for_the_grand_opening:0 "Подготовиться к торжественному событию"
+ BVR_prepare_for_the_grand_opening_desc:0 ""
+ BVR_prepare_for_the_grand_opening_tooltip:0 "Мы потеряем меньше политической власти, когда мы примем статус королевства."
+
+ BVR_claims_on_england:0 "Притязания на Англию"
+ BVR_claims_on_england_desc:0 ""
+
+ BVR_usurp_russian_power:0 "Розовая Чехословакия"
+ BVR_usurp_russian_power_desc:0 ""
+
+ BVR_establish_scandinavian_pretenders:0 "Назначить скандинавских претендентов"
+ BVR_establish_scandinavian_pretenders_desc:0 ""
+
+ BVR_press_colonial_claims:0 "Предъявить притязания на колонии"
+ BVR_press_colonial_claims_desc:0 ""
+
+ BVR_bavarian_militarism:0 "Баварский милитаризм"
+ BVR_bavarian_militarism_desc:0 ""
+
+ BVR_tour_buses:0 "Туристические автобусы"
+ BVR_tour_buses_desc:0 ""
+
+ BVR_plan_for_perrfection:0 "План по достижению совер-р-ршенства"
+ BVR_plan_for_perrfection_desc:0 ""
+
+ BVR_force_people_to_do_stuff:0 "Заставить людей заняться кое-чем"
+ BVR_force_people_to_do_stuff_desc:0 ""
+
+ BVR_support:0 "Роты поддержки"
+ BVR_support_desc:0 ""
+
+ BVR_arty_research:0 "Сверкающие пушки"
+ BVR_arty_research_desc:0 ""
+
+ BVR_a_lesson_in_theory:0 "Обучение теории"
+ BVR_a_lesson_in_theory_desc:0 ""
+
+ BVR_supremacy_of_skirts:0 "Превосходство юбочек"
+ BVR_supremacy_of_skirts_desc:0 ""
+
+ BVR_supremacy_of_sparkles:0 "Превосходство блёсточек"
+ BVR_supremacy_of_sparkles_desc:0 ""
+
+ smarter_than_we_seem:0 "Мы умнее, чем кажется"
+ smarter_than_we_seem_desc:0 ""
+
+ BVR_empower_the_assembly:0 "Дать больше прав корпорациям"
+ BVR_empower_the_assembly_desc:0 ""
+
+ BVR_spread_revolution:0 "Распространить Революцию"
+ BVR_spread_revolution_desc:0 ""
+
+ BVR_establish_trade_unions:0 "Учредить профсоюзы"
+ BVR_establish_trade_unions_desc:0 ""
+
+ BVR_abolish_the_monarchy:0 "Упразднить монархию"
+ BVR_abolish_the_monarchy_desc:0 ""
+
+ BVR_warrior_preparation_program:0 "Программа подготовки воинов"
+ BVR_warrior_preparation_program_desc:0 ""
+
+ BVR_the_peace_program:0 "Программа мира"
+ BVR_the_peace_program_desc:0 ""
+
+ BVR_support_immigration:0 "Поддержать иммиграцию"
+ BVR_support_immigration_desc:0 ""
+
+ BVR_the_femboy_front:0 "Женственный фронт"
+ BVR_the_femboy_front_desc:0 ""
+
+ BVR_modify_the_bavarian_plan:0 "Усовершенствовать Баварский план"
+ BVR_modify_the_bavarian_plan_desc:0 ""
+
+ BVR_break_the_chains:0 "Сломить оковы"
+ BVR_break_the_chains_desc:0 ""
+
+ BVR_prepare_for_conflict:0 "Отменить договор о мире"
+ BVR_prepare_for_conflict_desc:0 ""
+
+ BVR_the_flying_femboys:0 "Летим!"
+ BVR_the_flying_femboys_desc:0 ""
+
+ BVR_rebuild_the_airfields:0 "Отремонтировать аэродромы"
+ BVR_rebuild_the_airfields_desc:0 ""
+
+ BVR_interception_insanity:0 "Повёрнутость на перехватах"
+ BVR_interception_insanity_desc:0 ""
+
+ BVR_boom:0 "Бум"
+ BVR_boom_desc:0 ""
+
+ BVR_a_navy_with_no_ships:0 "Флот без кораблей"
+ BVR_a_navy_with_no_ships_desc:0 ""
+
+ BVR_university_of_flying:0 "Университет лётного дела"
+ BVR_university_of_flying_desc:0 ""
+
+ BVR_advanced_research:0 "Передовые разработки"
+ BVR_advanced_research_desc:0 ""
+
+ BVR_steal_recreational_planes:0 "Украсть самолёты для досуга"
+ BVR_steal_recreational_planes_desc:0 ""
+
+ BVR_the_flying_femboy_concert:0 "Фембой-концерт в небе"
+ BVR_the_flying_femboy_concert_desc:0 ""
+
+ BVR_oceans_exists:0 "Океаны существуют"
+ BVR_oceans_exists_desc:0 ""
+
+ BVR_throw_someone_into_the_water:0 "Скинуть кого-нибудь в воду"
+ BVR_throw_someone_into_the_water_desc:0 ""
+
+ BVR_figure_out_what_ships_are_good:0 "Понять, какие корабли годятся"
+ BVR_figure_out_what_ships_are_good_desc:0 ""
+
+ BVR_explosions:0 "Взрывы"
+ BVR_explosions_desc:0 ""
+
+ BVR_rule_the_waves:0 "Править морями"
+ BVR_rule_the_waves_desc:0 ""
+
+ BVR_protect_sock_trade_routes:0 "Защитить торговлю носочками"
+ BVR_protect_sock_trade_routes_desc:0 ""

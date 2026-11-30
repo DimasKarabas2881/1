@@ -1,0 +1,2331 @@
+focus_tree = {
+	id = pat_focus
+	
+	country = {
+		factor = 0
+		
+		modifier = {
+			add = 10
+			tag = PAT
+		}
+	}
+
+	continuous_focus_position = { x = 20 y = 2400 }
+
+	initial_show_position = {
+		x = 0
+	}
+
+
+	#Political Tree
+
+	focus = {
+		id = PAT_dreams_of_a_pink_russia
+
+		icon = dreams_of_a_pink_russia
+
+		x = 0
+		y = 0
+
+		prerequisite = { }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 400
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+			    id = pinkrussia.2
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_the_pat-triarch
+
+		icon = pat-triarch
+
+		x = -4
+		y = 1
+
+		relative_position_id = PAT_dreams_of_a_pink_russia
+
+		prerequisite = { focus = PAT_dreams_of_a_pink_russia }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_political_power = 50
+			create_intelligence_agency = yes
+		}
+	}
+
+	focus = {
+		id = PAT_the_father_of_beauty
+
+		icon = father_of_beauty
+
+		x = -2
+		y = 1
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_the_pat-triarch }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+			    id = pinkrussia.3
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_the_father_of_fashion
+
+		icon = father_of_fasion
+
+		x = 0
+		y = 1
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_the_pat-triarch }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+			    id = pinkrussia.4
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_the_father_of_art
+
+		icon = father_of_art
+
+		x = 2
+		y = 1
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_the_pat-triarch }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+			    id = pinkrussia.5
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_cuddle_with_communism
+
+		icon = cuddle_with_communism
+
+		x = -2
+		y = 2
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_the_father_of_art }
+		prerequisite = { focus = PAT_the_father_of_fashion }
+		prerequisite = { focus = PAT_the_father_of_beauty }
+
+		mutually_exclusive = { focus = PAT_socialism_is_silly }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAT_cuddling_with_communism
+		}
+	}
+
+	focus = {
+		id = PAT_socialism_is_silly
+
+		icon = socialism_is_silly
+
+		x = 2
+		y = 2
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_the_father_of_art }
+		prerequisite = { focus = PAT_the_father_of_fashion }
+		prerequisite = { focus = PAT_the_father_of_beauty }
+
+		mutually_exclusive = { focus = PAT_cuddle_with_communism }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+
+	focus = {
+		id = PAT_the_fem_language_theory
+
+		icon = fem_language
+
+		x = -2
+		y = 3
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_cuddle_with_communism focus = PAT_socialism_is_silly }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+			    id = pinkrussia.6
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_bavarian_connections
+
+		icon = bavarian_connections
+
+		x = 0
+		y = 3
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_cuddle_with_communism focus = PAT_socialism_is_silly }
+
+		available = {
+			has_government = adorablex
+			BVR = {
+				has_government = adorablex
+			}
+			NOT = {
+				has_war_with = BVR
+			}
+		}
+
+		bypass = {
+			BVR = {
+				NOT = {
+					has_government = adorablex
+				}
+			}
+		}
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+				id = pinkrussia.13
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_the_pink_manifesto
+
+		icon = lessons_in_latin
+
+		x = 2
+		y = 3
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_cuddle_with_communism focus = PAT_socialism_is_silly }
+
+		available = {
+			has_government = adorablex
+		}
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+				id = pinkrussia.12
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_the_holy_one
+
+		icon = the_holy_one
+
+		x = 0
+		y = 4
+
+		relative_position_id = PAT_the_pat-triarch
+
+		prerequisite = { focus = PAT_the_fem_language_theory }
+		prerequisite = { focus = PAT_bavarian_connections }
+		prerequisite = { focus = PAT_the_pink_manifesto }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_country_leader_trait = trait_the_holy_one
+			add_research_slot = 1
+		}
+	} 
+
+
+
+
+
+
+
+
+	#
+	#
+	#
+	#
+
+	# Headpats
+
+	#
+	#
+	#
+	#
+
+	focus = {
+		id = PAT_the_holy_order_of_headpats
+
+		icon = holy_order_of_headpats
+
+		x = 4
+		y = 1
+
+		relative_position_id = PAT_dreams_of_a_pink_russia
+
+		prerequisite = { focus = PAT_dreams_of_a_pink_russia }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = PAT_holy_order_tooltip
+		}
+	}
+
+	focus = {
+		id = PAT_the_clone_wars
+
+		icon = the_clone_wars
+
+		x = -2
+		y = 1
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_the_holy_order_of_headpats }
+
+		mutually_exclusive = { focus = PAT_conscription_with_benefits }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAT_the_cloned_wars
+		}
+	}
+
+	focus = {
+		id = PAT_conscription_with_benefits
+
+		icon = conscription_with_benefits
+
+		x = 2
+		y = 1
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_the_holy_order_of_headpats }
+
+		mutually_exclusive = { focus = PAT_the_clone_wars }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAT_conscription_benefits
+		}
+	}
+
+	focus = {
+		id = PAT_the_pink_council
+
+		icon = the_pink_council
+
+		x = -2
+		y = 2
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_conscription_with_benefits focus = PAT_the_clone_wars }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = PAT_the_pink_council_tooltip
+		}
+	}
+
+	focus = {
+		id = PAT_an_order_without_gender
+
+		icon = order_without_gender
+
+		x = 0
+		y = 2
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_conscription_with_benefits focus = PAT_the_clone_wars }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAT_order_without_gender
+		}
+	}
+
+	focus = {
+		id = PAT_winter_socks
+
+		icon = winter_socks
+
+		x = 2
+		y = 2
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_conscription_with_benefits focus = PAT_the_clone_wars }
+
+		mutually_exclusive = { }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_ideas = PAT_winter_socks
+			add_doctrine_cost_reduction = {
+				name = land_doc_bonus
+				cost_reduction = 0.35
+				uses = 2
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_soviets_reborn
+
+		icon = soviets_reborn
+
+		x = -2
+		y = 3
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_the_pink_council }
+		prerequisite = { focus = PAT_an_order_without_gender }
+		prerequisite = { focus = PAT_winter_socks }
+
+		mutually_exclusive = { focus = PAT_the_empire_reborn }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = PAT_soviets_tooltip
+			add_ideas = PAT_soviets_reborn
+		}
+	}
+
+	focus = {
+		id = PAT_the_empire_reborn
+
+		icon = empire_reborn
+
+		x = 2
+		y = 3
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_the_pink_council }
+		prerequisite = { focus = PAT_an_order_without_gender }
+		prerequisite = { focus = PAT_winter_socks }
+
+		mutually_exclusive = { focus = PAT_soviets_reborn }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 3
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = PAT_empire_tooltip
+			add_ideas = PAT_empire_reborn
+		}
+	}
+
+	focus = {
+		id = PAT_begin_the_ritual
+
+		icon = begin_the_ritual
+
+		x = 0
+		y = 4
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_soviets_reborn focus = PAT_the_empire_reborn }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = PAT_ritual_tooltip
+		}
+	}
+
+	focus = {
+		id = PAT_behold
+
+		icon = behold
+
+		x = -4
+		y = 5
+
+		relative_position_id = PAT_the_holy_order_of_headpats
+
+		prerequisite = { focus = PAT_begin_the_ritual }
+		prerequisite = { focus = PAT_the_holy_one }
+
+		available = {
+			has_government = adorablex
+		}
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			if = {
+				limit = {
+					is_ai = yes
+					BVR = {
+						is_ai = no
+					}
+				}
+				BVR = {
+					country_event = {
+					    id = pinkrussia.7
+					}
+				}
+			}
+			else = {
+				country_event = {
+				    id = pinkrussia.7
+				}
+			}
+			remove_ideas = PAT_being_cute_is_hard_work
+		}
+	}
+
+	focus = {
+		id = PAT_harbinger_of_heaven
+
+		icon = harbinger_of_heaven
+
+		x = -4
+		y = 1
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_behold }
+
+		mutually_exclusive = { focus = PAT_a_pink_front }
+
+		available = {
+			always = no
+		}
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = PAT_a_pink_front
+
+		icon = a_pink_front
+
+		x = 4
+		y = 1
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_behold }
+
+		mutually_exclusive = { focus = PAT_harbinger_of_heaven }
+
+		available = {
+			always = no
+		}
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+
+		}
+	}
+
+	#Ukraine
+
+	focus = {
+		id = PAT_enter_ukraine
+
+		icon = enter_ukraine
+
+		x = -2
+		y = 2
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_harbinger_of_heaven focus = PAT_a_pink_front }
+
+		available = {
+			NOT = {
+				owns_state = 202
+			}
+		}
+
+		bypass = { 
+			owns_state = 202
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			if = {
+				limit = {
+					country_exists = UKR
+				}
+				create_wargoal = {
+				    type = annex_everything
+				    target = UKR
+				}
+			}
+			else_if = {
+				limit = {
+					SOV = {
+						owns_state= 202
+					}
+				}
+				custom_effect_tooltip = PAT_enter_ukraine_tooltip
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_bessarabian_revolution
+
+		icon = order_without_gender
+
+		x = 0
+		y = 2
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_harbinger_of_heaven focus = PAT_a_pink_front }
+
+		available = {
+			NOT = {
+				OR = {
+					owns_state = 78
+					owns_state = 766
+				}
+			}
+		}
+
+		bypass = { 
+			OR = {
+				owns_state = 78
+				owns_state = 766
+			}
+		}
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			transfer_state = 78
+			transfer_state = 766
+		}
+	}
+
+	focus = {
+		id = PAT_a_holy_navy
+
+		icon = holy_navy
+
+		x = 2
+		y = 2
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_harbinger_of_heaven focus = PAT_a_pink_front }
+
+		available = {
+
+		}
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					free_building_slots = {
+						building = dockyard
+						size > 2
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
+
+			navy_experience = 50
+
+			add_tech_bonus = {
+				name = sea_doc_bonus
+				bonus = 0.50
+				uses = 3
+				category = naval_doctrine
+			}
+
+			add_tech_bonus = {
+				name = sub_bonus
+				bonus = 0.50
+				uses = 1
+				category = ss_tech
+			}
+
+			add_tech_bonus = {
+				name = sub_bonus
+				bonus = 0.50
+				uses = 2
+				category = bb_tech
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_for_the_patriarch
+
+		icon = for_the_patriarch
+
+		x = 0
+		y = 3
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_enter_ukraine }
+		prerequisite = { focus = PAT_bessarabian_revolution }
+		prerequisite = { focus = PAT_a_holy_navy }
+
+		available = {
+
+		}
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			create_wargoal = {
+			    type = annex_everything
+			    target = SOV
+			}
+			add_timed_idea = {
+				idea = PAT_the_pinks_rise
+				days = 360
+			}
+			every_state = {
+				limit = {
+					is_core_of = SOV
+				}
+				add_claim_by = PAT
+			}
+			add_state_core = 219
+		}
+	}
+
+	focus = {
+		id = PAT_in_the_heavens
+
+		icon = harbinger_of_heaven
+
+		x = -3
+		y = 4
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_for_the_patriarch }
+		prerequisite = { focus = PAT_harbinger_of_heaven }
+
+		available = {
+			has_full_control_of_state = 219
+			OR = {
+				SOV = {
+					has_capitulated = yes
+				}
+				NOT = {
+					country_exists = SOV
+				}
+				has_war = no
+			}
+		}
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			set_cosmetic_tag = THIRD_PINK_RUSSIA
+			country_event = {
+			    id = pinkrussia.11
+			}
+		}		
+	}
+
+	focus = {
+		id = PAT_a_free_russia
+
+		icon = a_pink_front
+
+		x = 3
+		y = 4
+
+		relative_position_id = PAT_behold
+
+		prerequisite = { focus = PAT_for_the_patriarch }
+		prerequisite = { focus = PAT_a_pink_front }
+
+		available = {
+			has_full_control_of_state = 219
+			OR = {
+				SOV = {
+					has_capitulated = yes
+				}
+				NOT = {
+					country_exists = SOV
+				}
+				has_war = no
+			}
+		}
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = 0.15
+		} 
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	#Thigh Highs
+
+	focus = {
+		id = PAT_modern_fashion
+
+		icon = thighhighs1
+
+		x = -11
+		y = 0
+
+		prerequisite = { }
+
+		mutually_exclusive = { }
+
+		available = {
+
+		}
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			country_event = {
+			    id = fbavaria.11
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_ramp_up_production
+
+		icon = bvr_ramp_up_production
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 1
+
+		prerequisite = { focus = PAT_modern_fashion }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			add_stability = 0.05
+			custom_effect_tooltip = BVR_prodcution_tooltip_1
+		}
+	}
+
+	focus = {
+		id = PAT_expand_the_sowing_complex
+
+		icon = bvr_expand_factories
+
+		relative_position_id = PAT_modern_fashion
+
+		x = -2
+		y = 1
+
+		prerequisite = { focus = PAT_modern_fashion }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+			        type = industrial_complex
+			        level = 2
+			        instant_build = yes
+			    }
+			}
+			random_owned_controlled_state = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+			        type = industrial_complex
+			        level = 1
+			        instant_build = yes
+			    }
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_ensure_excellent_quality
+
+		icon = bvr_high_quality
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 2
+		y = 1
+
+		prerequisite = { focus = PAT_modern_fashion }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_2
+		}
+	}
+
+	focus = {
+		id = PAT_tier_II_socks
+
+		icon = sock_tier_2
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 2
+
+		prerequisite = { focus = PAT_ensure_excellent_quality }
+		prerequisite = { focus = PAT_expand_the_sowing_complex }
+		prerequisite = { focus = PAT_ramp_up_production }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = BVR_socks_1
+				add_idea = BVR_socks_2
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_experimental_fabric
+
+		icon = bvr_fabric
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 3
+
+		prerequisite = { focus = PAT_tier_II_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_3
+		}
+	}
+
+	focus = {
+		id = PAT_bullet_proof_bows
+
+		icon = bvr_bows
+
+		relative_position_id = PAT_modern_fashion
+
+		x = -2
+		y = 3
+
+		prerequisite = { focus = PAT_tier_II_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_4
+		}
+	}
+
+	focus = {
+		id = PAT_cheap_as_dirt
+
+		icon = bvr_cheap
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 2
+		y = 3
+
+		prerequisite = { focus = PAT_tier_II_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_5
+		}
+	}
+
+	focus = {
+		id = PAT_tier_III_socks
+
+		icon = sock_tier_3
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 4
+
+		prerequisite = { focus = PAT_experimental_fabric }
+		prerequisite = { focus = PAT_bullet_proof_bows }
+		prerequisite = { focus = PAT_cheap_as_dirt }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = BVR_socks_2
+				add_idea = BVR_socks_3
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_performance_enhancing_fiber
+
+		icon = bvr_fiber
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 5
+
+		prerequisite = { focus = PAT_tier_III_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = more_cute_production_decision_tooltip		
+				has_decision = BVR_authorize_more_cute_production
+			}
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_6
+		}
+	}
+
+	focus = {
+		id = PAT_increased_enemy_distraction
+
+		icon = bvr_distraction
+
+		relative_position_id = PAT_modern_fashion
+
+		x = -2
+		y = 5
+
+		prerequisite = { focus = PAT_tier_III_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = more_cute_production_decision_tooltip		
+				has_decision = BVR_authorize_more_cute_production
+			}
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_7
+		}
+	}
+
+	focus = {
+		id = PAT_built_in_autopilot
+
+		icon = bvr_autopilot
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 2
+		y = 5
+
+		prerequisite = { focus = PAT_tier_III_socks }
+
+		mutually_exclusive = { }
+
+		available = {
+			custom_trigger_tooltip = {
+				tooltip = more_cute_production_decision_tooltip		
+				has_decision = BVR_authorize_more_cute_production
+			}
+		}
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_8
+		}
+	}
+
+	focus = {
+		id = PAT_tier_IV_socks
+
+		icon = sock_tier_4
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 6
+
+		prerequisite = { focus = PAT_performance_enhancing_fiber }
+		prerequisite = { focus = PAT_increased_enemy_distraction }
+		prerequisite = { focus = PAT_built_in_autopilot }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 4
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = BVR_socks_3
+				add_idea = BVR_socks_4
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_immortality_charm
+
+		icon = bvr_immortality
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 7
+
+		prerequisite = { focus = PAT_tier_IV_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 4
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_9
+		}
+	}
+
+	focus = {
+		id = PAT_shapeshifting_enhancements
+
+		icon = bvr_socks_question
+
+		relative_position_id = PAT_modern_fashion
+
+		x = -2
+		y = 7
+
+		prerequisite = { focus = PAT_tier_IV_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 4
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_10
+		}
+	}
+
+	focus = {
+		id = PAT_cognitive_enhancer
+
+		icon = bvr_cognitive_enhancer
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 2
+		y = 7
+
+		prerequisite = { focus = PAT_tier_IV_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 4
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_11
+		}
+	}
+
+	focus = {
+		id = PAT_tier_V_socks
+
+		icon = sock_tier_5
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 8
+
+		prerequisite = { focus = PAT_cognitive_enhancer }
+		prerequisite = { focus = PAT_shapeshifting_enhancements }
+		prerequisite = { focus = PAT_immortality_charm }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = BVR_socks_4
+				add_idea = BVR_socks_5
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_built_in_rocket_launcher
+
+		icon = bvr_rockets
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 9
+
+		prerequisite = { focus = PAT_tier_V_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 15
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_12
+		}
+	}
+
+	focus = {
+		id = PAT_infinite_storage
+
+		icon = bvr_infinite_storage
+
+		relative_position_id = PAT_modern_fashion
+
+		x = -2
+		y = 9
+
+		prerequisite = { focus = PAT_tier_V_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 15
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_13
+		}
+	}
+
+	focus = {
+		id = PAT_flight_capabilities
+
+		icon = bvr_socks_fly
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 2
+		y = 9
+
+		prerequisite = { focus = PAT_tier_V_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 15
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_14
+		}
+	}
+
+	focus = {
+		id = PAT_tier_VI_socks
+
+		icon = sock_tier_6
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 10
+
+		prerequisite = { focus = PAT_built_in_rocket_launcher }
+		prerequisite = { focus = PAT_infinite_storage }
+		prerequisite = { focus = PAT_flight_capabilities }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = BVR_socks_5
+				add_idea = BVR_socks_6
+			}
+		}
+	}
+
+	focus = {
+		id = PAT_plasma_field
+
+		icon = bvr_plasma_field
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 11
+
+		prerequisite = { focus = PAT_tier_VI_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 20
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_15
+		}
+	}
+
+	focus = {
+		id = PAT_infinite_comfort
+
+		icon = bvr_comfort
+
+		relative_position_id = PAT_modern_fashion
+
+		x = -2
+		y = 11
+
+		prerequisite = { focus = PAT_tier_VI_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 20
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_16
+		}
+	}
+
+	focus = {
+		id = PAT_teleportation_chip
+
+		icon = bvr_teleport
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 2
+		y = 11
+
+		prerequisite = { focus = PAT_tier_VI_socks }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 20
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = BVR_prodcution_tooltip_17
+		}
+	}
+
+	focus = {
+		id = PAT_tier_VII_socks
+
+		icon = sock_tier_7
+
+		relative_position_id = PAT_modern_fashion
+
+		x = 0
+		y = 12
+
+		prerequisite = { focus = PAT_plasma_field }
+		prerequisite = { focus = PAT_infinite_comfort }
+		prerequisite = { focus = PAT_teleportation_chip }
+
+		mutually_exclusive = { }
+
+		available = { }
+
+		bypass = { }
+
+		cost = 1
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+
+		completion_reward = {
+			swap_ideas = {
+				remove_idea = BVR_socks_6
+				add_idea = BVR_socks_7
+			}
+		}
+	}
+
+
+
+
+}

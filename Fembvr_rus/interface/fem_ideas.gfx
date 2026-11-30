@@ -1,0 +1,387 @@
+
+spriteTypes = {	
+
+	spriteType = {
+		name = "GFX_idea_femboynation"
+		texturefile = "gfx/interface/ideas/idea_femboy_nation.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_infighting"
+		texturefile = "gfx/interface/ideas/infighting.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_skirtprod"
+		texturefile = "gfx/interface/ideas/idea_skirt_production.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_rupprecht"
+		texturefile = "gfx/interface/ideas/idea_rupprecht.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_rupprecht_gone"
+		texturefile = "gfx/interface/ideas/idea_rupprecht_missing.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cutehigh"
+		texturefile = "gfx/interface/ideas/idea_cuteness_high.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cuteabove"
+		texturefile = "gfx/interface/ideas/idea_cuteness_above.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cuteave"
+		texturefile = "gfx/interface/ideas/idea_cuteness_average.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cutebel"
+		texturefile = "gfx/interface/ideas/idea_cuteness_below.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cutelow"
+		texturefile = "gfx/interface/ideas/idea_cuteness_low.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_femboy_generic"
+		texturefile = "gfx/interface/ideas/idea_femboy_generic.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_bavaria_felix_kiss"
+		texturefile = "gfx/interface/ideas/idea_bavaria_felix_kiss.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_fwilhelm"
+		texturefile = "gfx/interface/ideas/idea_wilhelm_kaiser.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_kaiser_felix"
+		texturefile = "gfx/interface/ideas/idea_felix_kaiser.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_femboy_money"
+		texturefile = "gfx/interface/ideas/idea_femboy_money.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_conscription_with_benefits"
+		texturefile = "gfx/interface/ideas/idea_conscription_with_benefits.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_empire_reborn"
+		texturefile = "gfx/interface/ideas/idea_empire_reborn.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mass_cloning"
+		texturefile = "gfx/interface/ideas/idea_mass_cloning.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_socks_icon"
+		texturefile = "gfx/interface/ideas/idea_socks.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_soviets_reborn"
+		texturefile = "gfx/interface/ideas/idea_soviets_reborn.png"
+	}
+
+
+
+
+
+
+
+
+
+
+
+	#Ministers
+
+
+	spriteType = {
+		name = "GFX_idea_astolfo"
+		texturefile = "gfx/interface/ideas/idea_astolfo.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_moxxie"
+		texturefile = "gfx/interface/ideas/idea_moxxie.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_felix"
+		texturefile = "gfx/interface/ideas/idea_felix.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_hshakey"
+		texturefile = "gfx/interface/ideas/idea_hshakey.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_izumi"
+		texturefile = "gfx/interface/ideas/idea_izumi.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_kirito"
+		texturefile = "gfx/interface/ideas/idea_kirito.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_link"
+		texturefile = "gfx/interface/ideas/idea_link.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_mariya"
+		texturefile = "gfx/interface/ideas/idea_mariya.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_nagisa"
+		texturefile = "gfx/interface/ideas/idea_nagisa.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_hideri"
+		texturefile = "gfx/interface/ideas/idea_hideri.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_saika"
+		texturefile = "gfx/interface/ideas/idea_saika.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_squid"
+		texturefile = "gfx/interface/ideas/idea_squid.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_kinuhata"
+		texturefile = "gfx/interface/ideas/idea_kinuhata.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_luigi"
+		texturefile = "gfx/interface/ideas/idea_luigi.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_patricia"
+		texturefile = "gfx/interface/ideas/idea_patricia.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_lean"
+		texturefile = "gfx/interface/ideas/idea_lean.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_tetora"
+		texturefile = "gfx/interface/ideas/idea_tetora.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_crusch"
+		texturefile = "gfx/interface/ideas/idea_crusch.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_ivan"
+		texturefile = "gfx/interface/ideas/idea_ivan.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_gospel_e"
+		texturefile = "gfx/interface/ideas/idea_minister_gospel_evil.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_gospel_h"
+		texturefile = "gfx/interface/ideas/idea_minister_gospel_holy.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_gospel"
+		texturefile = "gfx/interface/ideas/idea_minister_gospel_normal.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_stolas"
+		texturefile = "gfx/interface/ideas/idea_stolas.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_ringo"
+		texturefile = "gfx/interface/ideas/idea_ringo.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_kenjirou"
+		texturefile = "gfx/interface/ideas/idea_kenjirou.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_haku"
+		texturefile = "gfx/interface/ideas/idea_haku.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_fish_eye"
+		texturefile = "gfx/interface/ideas/idea_fish_eye.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_dio"
+		texturefile = "gfx/interface/ideas/idea_dio.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_cute_tree"
+		texturefile = "gfx/interface/ideas/idea_cute_tree.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_king_of_catmen"
+		texturefile = "gfx/interface/ideas/idea_king_of_catmen.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_von_whi"
+		texturefile = "gfx/interface/ideas/idea_von_whi.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_fluffy"
+		texturefile = "gfx/interface/ideas/idea_fluffy.png"
+	}
+
+	spriteType = {
+		name = "GFX_jake_lakeson"
+		texturefile = "gfx/interface/ideas/jake_lakeson.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_sir_pinkrick"
+		texturefile = "gfx/interface/ideas/idea_sir_pinkrick.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_chief_inspector_moderator"
+		texturefile = "gfx/interface/ideas/idea_chief_inspector_moderator.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_wycatt"
+		texturefile = "gfx/interface/ideas/idea_wycatt.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_1"
+		texturefile = "gfx/interface/ideas/idea_highcommand_1.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_2"
+		texturefile = "gfx/interface/ideas/idea_highcommand_2.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_3"
+		texturefile = "gfx/interface/ideas/idea_highcommand_3.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_4"
+		texturefile = "gfx/interface/ideas/idea_highcommand_4.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_5"
+		texturefile = "gfx/interface/ideas/idea_highcommand_5.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_6"
+		texturefile = "gfx/interface/ideas/idea_highcommand_6.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_7"
+		texturefile = "gfx/interface/ideas/idea_highcommand_7.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_8"
+		texturefile = "gfx/interface/ideas/idea_highcommand_8.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_9"
+		texturefile = "gfx/interface/ideas/idea_highcommand_9.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_highcommand_10"
+		texturefile = "gfx/interface/ideas/idea_highcommand_10.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_wingsheart"
+		texturefile = "gfx/interface/ideas/idea_wingsheart.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_big_boy_armor"
+		texturefile = "gfx/interface/ideas/big_boy_armor.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_turret_high_plating"
+		texturefile = "gfx/interface/ideas/turret_high_plating.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_fashionable_skirts"
+		texturefile = "gfx/interface/ideas/fashionable_skirts.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_plague_doctor"
+		texturefile = "gfx/interface/ideas/idea_plague_doctor.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_pink_general3"
+		texturefile = "gfx/interface/ideas/idea_pink_general3.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_pink_general2"
+		texturefile = "gfx/interface/ideas/idea_pink_general2.png"
+	}
+
+	spriteType = {
+		name = "GFX_idea_pink_general1"
+		texturefile = "gfx/interface/ideas/idea_pink_general1.png"
+	}
+
+}

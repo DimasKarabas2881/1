@@ -1,0 +1,20 @@
+﻿l_russian:
+ gift_accepted:0 "Ваш подарок приняли с большой радостью!"
+ action_deny:0 "Видимо, подарок ему не понравился..."
+ action_accept:0 "Превосходно! Как Вы могли понять, подарок ему сильно понравился."
+ action_neutral:0 "Похоже, эффект оказался околонулевым."
+ date_fail:0 "Он вежливо отклонил Ваше предложение."
+
+ good_title_1:0 "Успех!"
+ good_title_2:0 "  UwU!  "
+ good_title_3:0 "Идеально!"
+ good_title_4:0 "  Отлично! "
+ good_title_5:0 "  Страстно!  "
+
+ bad_title_1:0 " О нет! "
+ bad_title_2:0 "  Уф   "
+ bad_title_3:0 "  ...   "
+ bad_title_4:0 "  Хмм   "
+ bad_title_5:0 "  Ой  "
+
+ neutral_title_1:0 "Увы"

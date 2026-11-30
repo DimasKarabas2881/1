@@ -1,0 +1,67 @@
+﻿BVR_Inf_01 = 
+{
+	name = "Infantry Divisions"
+
+	for_countries = { BVR }
+
+	can_use = { always = yes }
+
+	fallback_name = "%d Cutetrooper Division"
+
+	ordered =
+	{
+		1 = { "%dst Cutetrooper Division" }
+		2 = { "%dnd Cutetrooper Division" }
+		3 = { "%drd Cutetrooper Division" }
+		4 = { "%dth Cutetrooper Division" }
+		5 = { "%dth Cutetrooper Division" }
+		6 = { "%dth Cutetrooper Division" }
+		7 = { "%dth Cutetrooper Division" }
+		8 = { "%dth Cutetrooper Division" }
+		9 = { "%dth Cutetrooper Division" }
+		10 = { "%dth Cutetrooper Division" }
+		11 = { "%dth Cutetrooper Division" }
+		12 = { "%dth Cutetrooper Division" }
+		13 = { "%dth Cutetrooper Division" }
+		14 = { "%dth Cutetrooper Division" }
+		15 = { "%dth Cutetrooper Division" }
+		16 = { "%dth Cutetrooper Division" }
+		17 = { "%dth Cutetrooper Division" }
+		18 = { "%dth Cutetrooper Division" }
+		19 = { "%dth Cutetrooper Division" }
+		20 = { "%dth Cutetrooper Division" }
+		21 = { "%dst Cutetrooper Division" }
+		22 = { "%dnd Cutetrooper Division" }
+		23 = { "%drd Cutetrooper Division" }
+		24 = { "%dth Cutetrooper Division" }
+		25 = { "%dth Cutetrooper Division" }
+		26 = { "%dth Cutetrooper Division" }
+		27 = { "%dth Cutetrooper Division" }
+		28 = { "%dth Cutetrooper Division" }
+		29 = { "%dth Cutetrooper Division" }
+		30 = { "%dth Cutetrooper Division" }
+		31 = { "%dst Cutetrooper Division" }
+		32 = { "%dnd Cutetrooper Division" }
+		33 = { "%drd Cutetrooper Division" }
+	}
+
+}
+
+BVR_Inf_02 = 
+{
+	name = "Infantry Divisions"
+
+	for_countries = { BVR }
+
+	can_use = { always = yes }
+
+	division_types = { "infantry" }
+
+	fallback_name = "Wholesome Brigade %d"
+
+	ordered =
+	{
+		1 = { "The First Brigade" }
+	}
+
+}
