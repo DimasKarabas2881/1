@@ -1,0 +1,301 @@
+ideas = {
+
+	country = {
+
+		PAT_support_for_pink_russia = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = BVR
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = -0.15
+			}
+		}
+
+		PAT_support_from_bavaria = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = femboy_money
+			
+			removal_cost = -1
+
+			on_add = {
+				add_offsite_building = { type = industrial_complex level = 3 }
+			}
+			
+			modifier = {
+				consumer_goods_factor = -0.05
+			}
+
+		}
+
+		PAT_cuddling_with_communism = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				communism_drift = 0.02
+				adorablex_drift = 0.02
+				compliance_gain = 0.03
+			}
+		}
+
+		PAT_the_cloned_wars = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = mass_cloning
+			
+			removal_cost = -1
+			
+			modifier = {
+				army_org_factor = 0.10
+				monthly_population = 1.00
+			}
+		}
+
+		PAT_being_cute_is_hard_work = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = -0.01
+				consumer_goods_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+		PAT_conscription_benefits = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = conscription_with_benefits
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription_factor = 0.15
+				war_support_factor = 0.20
+			}
+		}
+
+		PAT_order_without_gender = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				conscription = 0.02
+			}
+		}
+
+		PAT_winter_socks = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = socks_icon
+			
+			removal_cost = -1
+			
+			modifier = {
+				acclimatization_cold_climate_gain_factor = 0.20
+			}
+		}
+
+		PAT_the_pinks_rise = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.20
+				defense_bonus_against = 0.20
+			}
+		}
+
+		PAT_ritual_of_pats = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = femboy_generic
+			
+			removal_cost = -1
+			
+			modifier = {
+				tag = SOV
+				army_attack_factor = 0.05
+				supply_consumption_factor = -0.20
+			}
+		}
+
+		PAT_soviets_reborn = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = soviets_reborn
+			
+			removal_cost = -1
+			
+			modifier = {
+				consumer_goods_factor = 0.05
+				war_support_factor = 0.05
+				nuclear_production_factor = 0.20
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+
+		PAT_empire_reborn = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+				tag = PAT
+			}
+			
+			picture = empire_reborn
+			
+			removal_cost = -1
+			
+			modifier = {
+				political_power_gain = 0.15
+				consumer_goods_factor = -0.05
+			}
+		}
+	}
+
+}

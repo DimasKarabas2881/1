@@ -1,0 +1,302 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_dating_gui_background"
+		textureFile = "/gfx/interface/dating_gui_graphics/dating_gui_background.dds"
+	}
+
+	spriteType = {
+		name = "GFX_window_x"  
+		textureFile = "/gfx/interface/dating_gui_graphics/close_button.dds"
+	}
+
+	spriteType = {
+		name = "GFX_button_stalin"  
+		textureFile = "/gfx/interface/dating_gui_graphics/stalin_button.dds"
+	} 
+	spriteType = {
+		name = "GFX_button_fdr"  
+		textureFile = "/gfx/interface/dating_gui_graphics/fdr_button.dds"
+	}
+	spriteType = {
+		name = "GFX_button_vargas"  
+		textureFile = "/gfx/interface/dating_gui_graphics/vargas_button.dds"
+	}
+	spriteType = {
+		name = "GFX_button_linlithgow"  
+		textureFile = "/gfx/interface/dating_gui_graphics/linlithgow_button.dds"
+	}
+	spriteType = {
+		name = "GFX_button_hirohito"  
+		textureFile = "/gfx/interface/dating_gui_graphics/hirohito_button.dds"
+	}  
+
+	spriteType = {
+		name = "GFX_button_stalin_2"  
+		textureFile = "/gfx/interface/dating_gui_graphics/stalin_button_2.dds"
+	} 
+	spriteType = {
+		name = "GFX_button_fdr_2"  
+		textureFile = "/gfx/interface/dating_gui_graphics/fdr_button_2.dds"
+	}
+	spriteType = {
+		name = "GFX_button_vargas_2"  
+		textureFile = "/gfx/interface/dating_gui_graphics/vargas_button_2.dds"
+	}
+	spriteType = {
+		name = "GFX_button_linlithgow_2"  
+		textureFile = "/gfx/interface/dating_gui_graphics/linlithgow_button_2.dds"
+	}
+	spriteType = {
+		name = "GFX_button_hirohito_2"  
+		textureFile = "/gfx/interface/dating_gui_graphics/hirohito_button_2.dds"
+	}
+
+	spriteType = {
+		name = "GFX_button_stalin_3"
+		textureFile = "/gfx/interface/dating_gui_graphics/stalin_gone.dds"
+	} 
+	spriteType = {
+		name = "GFX_button_fdr_3"
+		textureFile = "/gfx/interface/dating_gui_graphics/fdr_gone.dds"
+	}
+	spriteType = {
+		name = "GFX_button_vargas_3"
+		textureFile = "/gfx/interface/dating_gui_graphics/vargas_gone.dds"
+	}
+	spriteType = {
+		name = "GFX_button_linlithgow_3"
+		textureFile = "/gfx/interface/dating_gui_graphics/linlith_gone.dds"
+	}
+	spriteType = {
+		name = "GFX_button_hirohito_3"
+		textureFile = "/gfx/interface/dating_gui_graphics/hirohito_gone.dds"
+	}
+
+
+	spriteType = {
+		name = "GFX_stalin_portrait"  
+		textureFile = "/gfx/leaders/SOV/Portrait_Soviet_Joseph_Stalin.dds"
+	}
+	spriteType = {
+		name = "GFX_fdr_portrait"  
+		textureFile = "/gfx/leaders/USA/Portrait_USA_Franklin_Roosevelt.dds"
+	}
+	spriteType = {
+		name = "GFX_vargas_portrait"  
+		textureFile = "/gfx/leaders/BRA/Portrait_Brazil_Getulio_Vargas.dds"
+	}
+	spriteType = {
+		name = "GFX_linlithgow_portrait"  
+		textureFile = "/gfx/leaders/RAJ/Portrait_British_Raj_Lord_Linlithgow.dds"
+	}
+	spriteType = {
+		name = "GFX_hirohito_portrait"  
+		textureFile = "/gfx/leaders/JAP/Portrait_Japan_Hirohito.dds"
+	}  
+
+	spriteType = {
+		name = "GFX_frame_dating"  
+		textureFile = "/gfx/interface/dating_gui_graphics/frame_icon.dds"
+	}
+
+	spriteType = {
+		name = "GFX_stalin_text"    
+		textureFile = "/gfx/interface/dating_gui_graphics/stalin_text.dds"
+	}
+	spriteType = {
+		name = "GFX_fdr_text"    
+		textureFile = "/gfx/interface/dating_gui_graphics/fdr_text.dds"
+	}
+	spriteType = {
+		name = "GFX_vargas_text"    
+		textureFile = "/gfx/interface/dating_gui_graphics/vargas_text.dds"
+	}
+	spriteType = {
+		name = "GFX_linlithgow_text"    
+		textureFile = "/gfx/interface/dating_gui_graphics/linlithgow_text.dds"
+	}
+	spriteType = {
+		name = "GFX_hirohito_text"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hirohito_text.dds"
+	}
+
+	spriteType = {
+		name = "GFX_hearts"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hearts.dds"
+	}
+	spriteType = {
+		name = "GFX_hearts2"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hearts_2.dds"
+	}
+	spriteType = {
+		name = "GFX_hearts1"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hearts_1.dds"
+	}
+	spriteType = {
+		name = "GFX_hearts0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hearts_0.dds"
+	} 
+
+
+	spriteType = {
+		name = "GFX_bguns"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_guns.dds"
+	} 
+	spriteType = {
+		name = "GFX_bfight"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_fighters.dds"
+	} 
+	spriteType = {
+		name = "GFX_btanks"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_tanks.dds"
+	}
+	spriteType = {
+		name = "GFX_meds"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_meds.dds"
+	} 
+	spriteType = {
+		name = "GFX_heavies"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_heavies.dds"
+	} 
+	spriteType = {
+		name = "GFX_pp_but"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_pp.dds"
+	} 
+	spriteType = {
+		name = "GFX_hug"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_hug.dds"
+	} 
+	spriteType = {
+		name = "GFX_headpat"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_headpat.dds"
+	} 
+	spriteType = {
+		name = "GFX_wink"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_wink.dds"
+	} 
+	spriteType = {
+		name = "GFX_smile"    
+		textureFile = "/gfx/interface/dating_gui_graphics/button_smile.dds"
+	}
+
+	spriteType = {
+		name = "GFX_bguns0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_guns_0.dds"
+	}
+	spriteType = {
+		name = "GFX_bfight0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_fighters_0.dds"
+	}
+	spriteType = {
+		name = "GFX_btanks0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_tanks_0.dds"
+	}
+	spriteType = {
+		name = "GFX_meds0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_meds_0.dds"
+	}
+	spriteType = {
+		name = "GFX_heavies0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_heavies_0.dds"
+	}
+	spriteType = {
+		name = "GFX_pp_but0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_pp_0.dds"
+	}
+	spriteType = {
+		name = "GFX_hug0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_hug_0.dds"
+	}
+	spriteType = {
+		name = "GFX_headpat0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_headpat_0.dds"
+	}
+	spriteType = {
+		name = "GFX_wink0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_wink_0.dds"
+	}
+	spriteType = {
+		name = "GFX_smile0"    
+		textureFile = "/gfx/interface/dating_gui_graphics/hidden_buttons/button_smile_0.dds"
+	}
+
+
+	spriteType = {
+		name = "GFX_neodiplomacy"    
+		textureFile = "/gfx/interface/dating_gui_graphics/neodiplomacy.dds"
+	} 
+	spriteType = {
+		name = "GFX_ask_on_date"    
+		textureFile = "/gfx/interface/dating_gui_graphics/ask_on_date.dds"
+	}
+	spriteType = {
+		name = "GFX_ask_on_date_off"    
+		textureFile = "/gfx/interface/dating_gui_graphics/ask_on_date_off.dds"
+	}
+
+	spriteType = {
+		name = "GFX_conf_box"    
+		textureFile = "/gfx/interface/dating_gui_graphics/confirmation_box.dds"
+	}
+
+	spriteType = {
+		name = "GFX_conf_box_x"    
+		textureFile = "/gfx/interface/dating_gui_graphics/confirmation_box_x.dds"
+	} 
+
+	
+
+	#Tips 
+	spriteType = {
+		name = "GFX_tip1"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip1.dds"
+	}
+	spriteType = {
+		name = "GFX_tip2"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip2.dds"
+	}
+	spriteType = {
+		name = "GFX_tip3"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip3.dds"
+	}
+	spriteType = {
+		name = "GFX_tip4"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip4.dds"
+	}
+	spriteType = {
+		name = "GFX_tip5"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip5.dds"
+	}
+	spriteType = {
+		name = "GFX_tip6"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip6.dds"
+	}
+	spriteType = {
+		name = "GFX_tip7"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip7.dds"
+	}
+	spriteType = {
+		name = "GFX_tip8"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip8.dds"
+	}
+	spriteType = {
+		name = "GFX_tip9"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip9.dds"
+	}
+	spriteType = {
+		name = "GFX_tip10"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip10.dds"
+	}
+	spriteType = {
+		name = "GFX_tip11"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip11.dds"
+	}
+	spriteType = {
+		name = "GFX_tip12"    
+		textureFile = "/gfx/interface/dating_gui_graphics/tips/tip12.dds"
+	} 
+
+
+
+}

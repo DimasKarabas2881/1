@@ -1,0 +1,419 @@
+﻿division_template = {
+	name = "Prussian Militia"
+
+	division_names_group = GER_Inf_01
+
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 0 y = 2 }
+		infantry = { x = 0 y = 3 }
+		infantry = { x = 0 y = 4 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+		infantry = { x = 1 y = 2 }
+		infantry = { x = 1 y = 3 }
+		infantry = { x = 1 y = 4 }
+	}
+	
+	support = {
+		engineer = { x = 0 y = 0 }
+        artillery = { x = 0 y = 1 }
+	}
+}
+
+units = {
+	
+	division= {	
+		
+		location = 9441
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11545
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 9540
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 6487
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 11359
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11219
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3367
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3528
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3340
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 9338
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 9441
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11545
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 9540
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 6487
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 11359
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11219
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3367
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3528
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3340
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 9338
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+	division= {	
+		
+		location = 9441
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11545
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 9540
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 6487
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 11359
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11219
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3367
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3528
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3340
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 9338
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 9441
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3535
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11545
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 9540
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 6487
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 3522
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}		
+			division= {	
+		
+		location = 11359
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 11219
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3367
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+			division= {	
+		
+		location = 3528
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 3340
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+		division= {	
+		
+		location = 9338
+		division_template = "Prussian Militia"
+		start_experience_factor = 0.3
+		start_equipment_factor = 0.75
+	}
+}

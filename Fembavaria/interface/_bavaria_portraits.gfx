@@ -1,0 +1,14 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_cute1"
+		texturefile = "gfx/leaders/BAVARIAMOD/cute1.png"
+	}
+
+
+	spriteType = {
+		name = "GFX_bavaria_general1"
+		texturefile = "gfx/leaders/BAVARIAMOD/general1.png"
+	}
+	
+}

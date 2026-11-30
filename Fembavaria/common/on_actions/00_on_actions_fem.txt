@@ -1,0 +1,13 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			every_country = {
+				limit = {
+					tag = GER
+				}
+				country_event = { id = fbavaria.51 }
+				set_global_flag = GER_bavarian_crisis
+			}
+		}
+	}
+}

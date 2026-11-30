@@ -1,0 +1,8 @@
+on_startup = {
+    effect = {
+        if = {
+            limit = { tag = BVR }
+            set_garrison_template = "Garrison Detachment"
+        }
+    }
+}

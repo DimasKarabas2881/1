@@ -1,0 +1,55 @@
+spriteTypes = {	
+
+	### The Mod ###
+
+	SpriteType = {
+		name = "GFX_cuteness_extract_refining_medium"
+		texturefile = "gfx/interface/technologies/cuteness_extract_refining.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_cuteness_refining_2_medium"
+		texturefile = "gfx/interface/technologies/cuteness_upgrade_0.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_cuteness_refining_3_medium"
+		texturefile = "gfx/interface/technologies/cuteness_upgrade_1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_cuteness_refining_4_medium"
+		texturefile = "gfx/interface/technologies/cuteness_upgrade_2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_cuteness_refining_5_medium"
+		texturefile = "gfx/interface/technologies/cuteness_upgrade_3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_mechanical_ears_medium"
+		texturefile = "gfx/interface/technologies/catears_1.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_electronic_ears_medium"
+		texturefile = "gfx/interface/technologies/catears_2.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_nuclear_ears_medium"
+		texturefile = "gfx/interface/technologies/catears_3.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_hair_extensions_medium"
+		texturefile = "gfx/interface/technologies/catear_hair_extensions.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_new_variations_medium"
+		texturefile = "gfx/interface/technologies/catear_environment.dds"
+	} 
+
+}

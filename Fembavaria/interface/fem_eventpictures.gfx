@@ -1,0 +1,130 @@
+spriteTypes = {
+ 
+	spriteType = {
+		name = "GFX_report_event_bavaria_concert"
+		texturefile = "gfx/event_pictures/report_bavaria_concert_1.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_bavaria_concert_2"
+		texturefile = "gfx/event_pictures/report_bavaria_concert_2.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_bavaria_concert_3"
+		texturefile = "gfx/event_pictures/report_bavaria_concert_3.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_bavaria_concert_4"
+		texturefile = "gfx/event_pictures/report_bavaria_concert_4.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_bavaria_concert_5"
+		texturefile = "gfx/event_pictures/report_bavaria_concert_5.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_bavaria_concert_6"
+		texturefile = "gfx/event_pictures/report_bavaria_concert_6.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_femboy_bavaria"
+		texturefile = "gfx/event_pictures/report_bavaria.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_rupprecht"
+		texturefile = "gfx/event_pictures/report_rupprecht.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_felixnew"
+		texturefile = "gfx/event_pictures/report_felix.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_wilhelm_f"
+		texturefile = "gfx/event_pictures/report_f_wilhelm.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_patriarch_1"
+		texturefile = "gfx/event_pictures/report_patriarch_1.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_patriarch_2"
+		texturefile = "gfx/event_pictures/report_patriarch_2.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_event_patriarch_3"
+		texturefile = "gfx/event_pictures/report_patriarch_3.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_massive_loom"
+		texturefile = "gfx/event_pictures/report_massive_loom.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_cat_appreciation_day"
+		texturefile = "gfx/event_pictures/report_cat_appreciation_day.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_sparkles"
+		texturefile = "gfx/event_pictures/report_sparkles.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_throne"
+		texturefile = "gfx/event_pictures/report_throne.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_nocute"
+		texturefile = "gfx/event_pictures/report_nocute.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_maxcute"
+		texturefile = "gfx/event_pictures/report_maxcute.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_warrior"
+		texturefile = "gfx/event_pictures/report_warrior.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_mountains"
+		texturefile = "gfx/event_pictures/report_mountains.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_cutecity"
+		texturefile = "gfx/event_pictures/report_cutecity.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_cuteroom"
+		texturefile = "gfx/event_pictures/report_cuteroom.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_astolfo"
+		texturefile = "gfx/event_pictures/report_astolfo.dds"
+	}
+
+	spriteType = {
+		name = "GFX_report_paris"
+		texturefile = "gfx/event_pictures/report_paris.dds"
+	}
+
+	
+
+}

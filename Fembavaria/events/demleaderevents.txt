@@ -1,0 +1,293 @@
+add_namespace = dembavaria
+
+# Nagisa
+country_event = {
+	id = dembavaria.1
+	title = dembavaria.1.t
+	desc = dembavaria.1.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.1.a
+		add_country_leader_role = {
+			character = BVR_nagisa
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					strategically_cute
+					dangerous_and_deadly
+				}
+				desc = NAGISA_LEADER_DESC
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Bridget
+country_event = {
+	id = dembavaria.2
+	title = dembavaria.2.t
+	desc = dembavaria.2.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.2.a
+		add_country_leader_role = {
+			character = BVR_bridget
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					sheher
+					yoyo
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Envy
+country_event = {
+	id = dembavaria.3
+	title = dembavaria.3.t
+	desc = dembavaria.3.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.3.a
+		add_country_leader_role = {
+			character = BVR_envy
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					enby
+					homunculus_of_terror
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# John Cena
+country_event = {
+	id = dembavaria.4
+	title = dembavaria.4.t
+	desc = dembavaria.4.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.4.a
+		add_country_leader_role = {
+			character = BVR_john
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					you_cant_see_me
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# K
+country_event = {
+	id = dembavaria.5
+	title = dembavaria.5.t
+	desc = dembavaria.5.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.5.a
+		add_country_leader_role = {
+			character = BVR_k
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					blade_runner
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Ken
+country_event = {
+	id = dembavaria.6
+	title = dembavaria.6.t
+	desc = dembavaria.6.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.6.a
+		add_country_leader_role = {
+			character = BVR_ken
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					the_best_boyfriend
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Edward VIII
+country_event = {
+	id = dembavaria.7
+	title = dembavaria.7.t
+	desc = dembavaria.7.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.7.a
+		add_country_leader_role = {
+			character = BVR_EDWARD
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					king_of_canada
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Macaron
+country_event = {
+	id = dembavaria.8
+	title = dembavaria.8.t
+	desc = dembavaria.8.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.8.a
+		add_country_leader_role = {
+			character = BVR_MARG
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					theythem
+					double_liner
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Ryan
+country_event = {
+	id = dembavaria.9
+	title = dembavaria.9.t
+	desc = dembavaria.9.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.9.a
+		add_country_leader_role = {
+			character = BVR_RYAN
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					literally_me
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Wizard Lord Pheonix
+country_event = {
+	id = dembavaria.11
+	title = dembavaria.11.t
+	desc = dembavaria.11.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.11.a
+		add_country_leader_role = {
+			character = BVR_WIZARDLOREPHOENIX
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					fire_magic
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}
+
+# Tetra
+country_event = {
+	id = dembavaria.12
+	title = dembavaria.12.t
+	desc = dembavaria.12.d
+	picture = GFX_report_event_femboy_bavaria
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.12.a
+		add_country_leader_role = {
+			character = BVR_tetra
+			country_leader = {
+				expire = "1965.1.1"
+				ideology = cutenessology
+				traits = {
+					holy_roman_empress
+					cleric
+				}
+			}
+			promote_leader = yes
+		}
+	}
+}

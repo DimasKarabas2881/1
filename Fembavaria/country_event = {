@@ -1,0 +1,69 @@
+country_event = {
+	id = dembavaria.200
+	title = dembavaria.200.t
+	desc = dembavaria.200.d
+	picture = GFX_report_event_germany_map
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = dembavaria.200.a
+
+		# --- poland ---
+		POL = { set_country_flag = breakaway_from_bvr }
+		784 = { transfer_state_to = POL }
+		95 = { transfer_state_to = POL }
+		97 = { transfer_state_to = POL }
+		10 = { transfer_state_to = POL }
+		92 = { transfer_state_to = POL }
+		88 = { transfer_state_to = POL }
+		90 = { transfer_state_to = POL }
+		89 = { transfer_state_to = POL }
+		91 = { transfer_state_to = POL }
+		93 = { transfer_state_to = POL }
+		94 = { transfer_state_to = POL }
+		declare_war_on = {
+		    target = POL
+		    type = annex_everything
+		}
+
+	hidden_effect = {
+	POL = {
+		add_equipment_to_stockpile = {
+			type = infantry_equipment_0
+			amount = 5000
+			producer = POL
+		}
+		add_equipment_to_stockpile = {
+			type = artillery_equipment_0
+			amount = 500
+			producer = POL
+		}
+		if = {
+			limit = { has_dlc = "No Step Back" }
+			add_equipment_to_stockpile = {
+				type = light_tank_chassis_1
+				amount = 200
+				producer = POL
+				variant_name = "Prussian Light Tank"
+			}
+		}
+		else = {
+			add_equipment_to_stockpile = {
+				type = light_tank_equipment_1
+				amount = 200
+				producer = POL
+			}
+		}
+		add_equipment_to_stockpile = {
+			type = motorized_equipment_0
+			amount = 100
+			producer = POL
+		}
+		load_oob = "POL_breakaway_spam"
+		load_oob = "POL_breakaway_tanks"
+	}
+	}
+	}
+}

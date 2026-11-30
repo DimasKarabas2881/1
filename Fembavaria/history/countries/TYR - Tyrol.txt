@@ -1,0 +1,31 @@
+﻿capital = 153
+
+oob = "BVR_1936"
+
+set_research_slots = 3
+
+set_technology = {
+}
+
+set_politics = {
+	ruling_party = adorablex
+	last_election = "1935.10.27"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	adorablex = 85
+	communism = 5
+	fascism = 1
+	democratic = 9
+}
+
+add_ideas = {
+	extensive_conscription
+	BVR_low
+}
+
+recruit_character = TYR_Luka
+
+set_stability = 0.40
+set_war_support = 0.40

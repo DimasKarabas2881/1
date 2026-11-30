@@ -1,0 +1,32 @@
+state = {
+	id = 1082
+	name = "Schwaben"
+	manpower = 659000
+	
+	state_category = town
+
+	history = {
+		owner = GER
+		
+		diplomatic_details = {
+			add_core_of = GER
+			add_core_of = BVR
+		}
+		
+		victory_points = {
+			708 1 
+		}
+		
+		buildings = {
+			infrastructure = 1
+			industrial_complex = 0 
+			arms_factory = 0       
+		}
+	}
+
+	provinces = {
+		708 9666 11638 
+	}
+
+	local_supplies = 0.0
+}

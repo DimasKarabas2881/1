@@ -1,0 +1,33 @@
+state = {
+	id = 1083
+	name = "Unterfranken"
+	manpower = 844000
+	
+	state_category = town
+
+	history = {
+		owner = GER
+		
+			
+		diplomatic_details = {
+			add_core_of = GER
+			add_core_of = BVR
+		}
+		
+		victory_points = {
+			6421 1 
+		}
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 1
+			arms_factory = 0
+		}
+	}
+
+	provinces = {
+		6421 6594 9557 9572 11417 13116 
+	}
+
+	local_supplies = 0.0
+}

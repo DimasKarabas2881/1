@@ -1,0 +1,36 @@
+characters={
+	GER_konrad_adenauer_new={
+		name= "Konrad Adenauer"
+		portraits={
+
+		}
+	}
+	GER_wilhelm_ii_new={ 
+		name=GER_wilhelm_ii
+		portraits={
+			civilian={
+				large="GFX_portrait_ger_wilhelm_ii"
+			}	
+		}
+	}
+	GER_wilhelm_iii_new={
+		name=GER_wilhelm_iii
+		portraits={
+			civilian={
+				large="GFX_portrait_ger_wilhelm_iii"
+			}	
+		}
+	}
+	GER_felix={
+		name = "Felix von Wittelsbach"
+		portraits={
+			civilian={
+				large="gfx/leaders/BVR/portrait_felix.png"
+			}
+			army={
+				large="gfx/leaders/BVR/portrait_felix_general.png"
+				small="GFX_idea_felix"
+			}
+		}
+	}
+}

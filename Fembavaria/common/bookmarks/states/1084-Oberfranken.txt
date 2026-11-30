@@ -1,0 +1,33 @@
+state = {
+	id = 1084
+	name = "Oberfranken"
+	manpower = 550000
+	
+	state_category = town
+
+	history = {
+		owner = GER
+		
+		diplomatic_details = {
+			add_core_of = GER
+			add_core_of = BVR
+		}
+		
+		# Victory point set on province 586 with a value of 1
+		victory_points = {
+			586 1 
+		}
+		
+		buildings = {
+			infrastructure = 2
+			industrial_complex = 0
+			arms_factory = 1
+		}
+	}
+
+	provinces = {
+		3474 9416 11404 
+	}
+
+	local_supplies = 0.0
+}

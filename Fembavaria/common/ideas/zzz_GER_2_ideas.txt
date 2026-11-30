@@ -1,0 +1,54 @@
+ideas = {
+
+	country = {
+
+		GER_nsdap_infighting = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+
+			}
+			
+			picture = infighting
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.20
+				political_power_gain = -1.00
+			}
+		}
+
+		GER_bavarian_shadow_government = {
+		
+			allowed = {
+				always = no
+			}
+			
+			allowed_civil_war = {
+				always = yes
+			}
+
+			available = {
+
+			}
+			
+			picture = bavaria_felix_kiss
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = -0.15
+			}
+		}
+
+	}
+
+}
