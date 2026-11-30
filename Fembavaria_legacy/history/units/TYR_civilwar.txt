@@ -1,0 +1,55 @@
+
+division_template = {
+	name = "Tyrol Separatist Division"
+	template_counter=0
+	regiments = {
+		infantry = { x = 0 y = 0 }
+		infantry = { x = 0 y = 1 }
+		infantry = { x = 1 y = 0 }
+		infantry = { x = 1 y = 1 }
+	}
+
+	support = {
+		engineer = { x = 0 y = 0 }
+	}
+}
+
+units = {
+	
+	division = {
+		location = 673
+		division_template = "Tyrol Separatist Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.75
+	}
+
+	division = {
+		location = 11615
+		division_template = "Tyrol Separatist Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.75
+	}
+
+	division = {
+		location = 11618
+		division_template = "Tyrol Separatist Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.75
+	}
+
+	division = {
+		location = 11615
+		division_template = "Tyrol Separatist Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.75
+	}
+
+	division = {
+		location = 11618
+		division_template = "Tyrol Separatist Division"
+		start_experience_factor = 0.5
+		start_equipment_factor = 0.75
+	}
+
+}
+

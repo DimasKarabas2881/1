@@ -1,0 +1,159 @@
+spriteTypes = {
+
+	#Pictures
+
+	spriteType = {
+		name = "GFX_decision_cute"
+		texturefile = "gfx/interface/decisions/decision_category_cute.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_femboy_russia"
+		texturefile = "gfx/interface/decisions/decision_category_russia.dds"
+	}
+
+
+	#Category Icons
+
+	spriteType = {
+		name = "GFX_decision_cute_icon"
+		texturefile = "gfx/interface/decisions/decision_category_cute_icon.dds"
+	}
+
+
+	#Decisions
+
+	spriteType = {
+		name = "GFX_decision_cute_felix"
+		texturefile = "gfx/interface/decisions/decision_cute.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cute_factories"
+		texturefile = "gfx/interface/decisions/decision_cute_factories.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cute_factory"
+		texturefile = "gfx/interface/decisions/decision_cute_factory.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cute_astolfo"
+		texturefile = "gfx/interface/decisions/decision_cute_militarism.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cute_skirt"
+		texturefile = "gfx/interface/decisions/decision_cute_skirts.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cute_tomboy"
+		texturefile = "gfx/interface/decisions/decision_cute_tomboy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_cau_propaganda"
+		texturefile = "gfx/interface/decisions/decision_cau_prop.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_femboy_hat"
+		texturefile = "gfx/interface/decisions/decision_femboy_hat.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_revolution_south"
+		texturefile = "gfx/interface/decisions/decision_revolution_femboy.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_femboy_ship"
+		texturefile = "gfx/interface/decisions/decision_ship.dds"
+	}
+
+	spriteType = {
+		name = "GFX_decision_ukr_propaganda"
+		texturefile = "gfx/interface/decisions/decision_ukr_prop.dds"
+	}
+
+	# New Cute Decisions
+
+	spriteType = {
+		name = "GFX_decision_boots"
+		texturefile = "gfx/interface/decisions/decision_boots.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_city_new"
+		texturefile = "gfx/interface/decisions/decision_city_new.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_clean"
+		texturefile = "gfx/interface/decisions/decision_clean.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cooperative_training"
+		texturefile = "gfx/interface/decisions/decision_cooperative_training.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cute_clothing_mandate"
+		texturefile = "gfx/interface/decisions/decision_cute_clothing_mandate.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cuteness_training"
+		texturefile = "gfx/interface/decisions/decision_cuteness_training.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_cuteness_upgrade"
+		texturefile = "gfx/interface/decisions/decision_cuteness_upgrade.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_everyweek"
+		texturefile = "gfx/interface/decisions/decision_everyweek.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_export_cuteness"
+		texturefile = "gfx/interface/decisions/decision_export_cuteness.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_flower"
+		texturefile = "gfx/interface/decisions/decision_flower.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_industrialization_programs"
+		texturefile = "gfx/interface/decisions/decision_industrialization_programs.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_kindness"
+		texturefile = "gfx/interface/decisions/decision_kindness.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_mandate_part"
+		texturefile = "gfx/interface/decisions/decision_mandate_part.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_newfashion"
+		texturefile = "gfx/interface/decisions/decision_newfashion.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_open_mindset"
+		texturefile = "gfx/interface/decisions/decision_open_mindset.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_scary_parade"
+		texturefile = "gfx/interface/decisions/decision_scary_parade.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_silly_parade"
+		texturefile = "gfx/interface/decisions/decision_silly_parade.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_tomboy2"
+		texturefile = "gfx/interface/decisions/decision_tomboy2.dds"
+	}
+	spriteType = {
+		name = "GFX_decision_tomboy3"
+		texturefile = "gfx/interface/decisions/decision_tomboy3.dds"
+	}
+}

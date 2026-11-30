@@ -1,0 +1,196 @@
+increase_opinion_10 = {
+	random_list = {
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 1
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 2
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 3
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 4
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 5
+			}
+	    }
+	}
+	if = {
+		limit = {
+			check_variable = { datingLeader = 1 }
+		}
+		add_to_variable = {
+			var = one_opinion
+			value = 10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 2 }
+		}
+		add_to_variable = {
+			var = two_opinion
+			value = 10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 3 }
+		}
+		add_to_variable = {
+			var = three_opinion
+			value = 10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 4 }
+		}
+		add_to_variable = {
+			var = four_opinion
+			value = 10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 5 }
+		}
+		add_to_variable = {
+			var = five_opinion
+			value = 10
+		}
+	}
+}
+
+decrease_opinion_10 = {
+	random_list = {
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 6
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 7
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 8
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 9
+			}
+	    }
+	    20 = {
+		    set_variable = {
+				var = conf_box_title_var
+				value = 10
+			}
+	    }
+	}
+	set_variable = {
+        conf_box_var = 2
+    }
+	if = {
+		limit = {
+			check_variable = { datingLeader = 1 }
+		}
+		add_to_variable = {
+			var = one_opinion
+			value = -10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 2 }
+		}
+		add_to_variable = {
+			var = two_opinion
+			value = -10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 3 }
+		}
+		add_to_variable = {
+			var = three_opinion
+			value = -10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 4 }
+		}
+		add_to_variable = {
+			var = four_opinion
+			value = -10
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { datingLeader = 5 }
+		}
+		add_to_variable = {
+			var = five_opinion
+			value = -10
+		}
+	}
+}
+
+give_action = {
+	if = {
+		limit = {
+			always = no
+		}
+	}
+	else = {
+		random_list = {
+		    40 = {
+			    increase_opinion_10 = yes
+				set_variable = {
+			        conf_box_var = 3
+			    }
+		    }
+		    40 = {
+			    set_variable = {
+					var = conf_box_title_var
+					value = 11
+				}
+				set_variable = {
+			        conf_box_var = 4
+			    }
+		    }
+		    20 = {
+			    decrease_opinion_10 = yes
+		    }
+		}
+	}
+}
+
+dating_success_check = {
+	
+}

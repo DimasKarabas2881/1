@@ -1,0 +1,43 @@
+characters={
+	FSC_Ezreal={
+		name = "Ezreal"
+		portraits={
+			civilian={
+				large="gfx/leaders/FSC/portrait_ezreal.png"
+			}
+		}
+		country_leader={
+			ideology=cutenessology
+			traits={
+				skillshot_adc
+				cocky_archaelogist
+			}
+			expire="1965.1.1.1"
+		}
+		field_marshal = {
+			traits = { brilliant_strategist }
+			skill = 4
+			attack_skill = 6
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
+	}
+
+	FSC_bune={
+		name="Bune"
+		portraits={
+			civilian={
+				large="gfx/leaders/FSC/portrait_bune.png"
+			}
+		}
+		corps_commander={
+			traits={ trait_reckless }
+			skill=3
+			attack_skill=2
+			defense_skill=4
+			planning_skill=2
+			logistics_skill=2
+		}
+	}
+}

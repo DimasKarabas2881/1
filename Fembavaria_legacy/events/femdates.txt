@@ -1,0 +1,522 @@
+add_namespace = fbavariad
+
+#
+#
+#
+#
+#
+
+# Stalin (1)
+
+#
+#
+#
+#
+#
+
+
+country_event = {
+	id = fbavariad.1
+	title = fbavariad.1.t
+	desc = fbavariad.1.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.1.a
+	}
+}
+
+country_event = {
+	id = fbavariad.2
+	title = fbavariad.2.t
+	desc = fbavariad.2.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.2.a
+	}
+}
+
+country_event = {
+	id = fbavariad.3
+	title = fbavariad.3.t
+	desc = fbavariad.3.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.3.a
+	}
+}
+
+country_event = {
+	id = fbavariad.4
+	title = fbavariad.4.t
+	desc = fbavariad.4.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.4.a
+		country_event = { id = fbavariad.5 }
+	}
+	option = {
+		name = fbavariad.4.b
+		country_event = { id = fbavariad.6 }
+	}
+}
+
+country_event = {
+	id = fbavariad.5
+	title = fbavariad.5.t
+	desc = fbavariad.5.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.5.a
+		add_manpower = 1000000
+		SOV = {
+			add_manpower = -1000000
+		}
+	}
+}
+
+country_event = {
+	id = fbavariad.6
+	title = fbavariad.6.t
+	desc = fbavariad.6.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.6.a
+		add_manpower = 1000000
+		SOV = {
+			add_manpower = -1000000
+		}
+	}
+}
+
+#
+#
+#
+#
+#
+
+# FDR (2)
+
+#
+#
+#
+#
+#
+
+
+country_event = {
+	id = fbavariad.7
+	title = fbavariad.7.t
+	desc = fbavariad.7.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.7.a
+	}
+}
+
+country_event = {
+	id = fbavariad.8
+	title = fbavariad.8.t
+	desc = fbavariad.8.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.8.a
+	}
+}
+
+country_event = {
+	id = fbavariad.9
+	title = fbavariad.9.t
+	desc = fbavariad.9.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.9.a
+	}
+}
+
+country_event = {
+	id = fbavariad.10
+	title = fbavariad.10.t
+	desc = fbavariad.10.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.10.a
+		add_ideas = BVR_best_trade_deal_in_the_history_of_trade_deals
+	}
+}
+
+country_event = {
+	id = fbavariad.11
+	title = fbavariad.11.t
+	desc = fbavariad.11.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.11.a
+	}
+}
+
+country_event = {
+	id = fbavariad.12
+	title = fbavariad.12.t
+	desc = fbavariad.12.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.12.a
+	}
+}
+
+#
+#
+#
+#
+#
+
+# Vargas (3)
+
+#
+#
+#
+#
+#
+
+
+country_event = {
+	id = fbavariad.13
+	title = fbavariad.13.t
+	desc = fbavariad.13.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.13.a
+	}
+}
+
+country_event = {
+	id = fbavariad.14
+	title = fbavariad.14.t
+	desc = fbavariad.14.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.14.a
+	}
+}
+
+country_event = {
+	id = fbavariad.15
+	title = fbavariad.15.t
+	desc = fbavariad.15.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.15.a
+	}
+}
+
+country_event = {
+	id = fbavariad.16
+	title = fbavariad.16.t
+	desc = fbavariad.16.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.16.a
+		every_state = {
+			limit = {
+				is_core_of = BRA
+			}
+			add_core_of = BVR
+		}
+		annex_country = {
+		    target = BRA
+		    transfer_troops = yes
+		}
+	}
+}
+
+country_event = {
+	id = fbavariad.17
+	title = fbavariad.17.t
+	desc = fbavariad.17.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.17.a
+	}
+}
+
+country_event = {
+	id = fbavariad.18
+	title = fbavariad.18.t
+	desc = fbavariad.18.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.18.a
+	}
+}
+
+#
+#
+#
+#
+#
+
+# Linlithgow (4)
+
+#
+#
+#
+#
+#
+
+
+country_event = {
+	id = fbavariad.19
+	title = fbavariad.19.t
+	desc = fbavariad.19.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.19.a
+	}
+}
+
+country_event = {
+	id = fbavariad.20
+	title = fbavariad.20.t
+	desc = fbavariad.20.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.20.a
+	}
+}
+
+country_event = {
+	id = fbavariad.21
+	title = fbavariad.21.t
+	desc = fbavariad.21.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.21.a
+	}
+}
+
+country_event = {
+	id = fbavariad.22
+	title = fbavariad.22.t
+	desc = fbavariad.22.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.22.a
+		puppet = RAJ
+	}
+}
+
+country_event = {
+	id = fbavariad.23
+	title = fbavariad.23.t
+	desc = fbavariad.23.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.23.a
+	}
+}
+
+country_event = {
+	id = fbavariad.24
+	title = fbavariad.24.t
+	desc = fbavariad.24.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.24.a
+	}
+}
+
+#
+#
+#
+#
+#
+
+# Hirohito (5)
+
+#
+#
+#
+#
+#
+
+
+country_event = {
+	id = fbavariad.25
+	title = fbavariad.25.t
+	desc = fbavariad.25.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.25.a
+	}
+}
+
+country_event = {
+	id = fbavariad.26
+	title = fbavariad.26.t
+	desc = fbavariad.26.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.26.a
+	}
+}
+
+country_event = {
+	id = fbavariad.27
+	title = fbavariad.27.t
+	desc = fbavariad.27.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.27.a
+	}
+}
+
+country_event = {
+	id = fbavariad.28
+	title = fbavariad.28.t
+	desc = fbavariad.28.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.28.a
+		add_country_leader_trait = empress_of_japan
+	}
+}
+
+country_event = {
+	id = fbavariad.29
+	title = fbavariad.29.t
+	desc = fbavariad.29.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.29.a
+	}
+}
+
+country_event = {
+	id = fbavariad.30
+	title = fbavariad.30.t
+	desc = fbavariad.30.d
+	picture = GFX_report_event_felixnew
+
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = fbavariad.30.a
+	}
+}

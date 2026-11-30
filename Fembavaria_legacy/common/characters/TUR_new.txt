@@ -1,0 +1,11 @@
+characters={
+	link_sultan={
+		name = "Sultana Zelda?"
+		portraits={
+			civilian={
+				large="gfx/leaders/TUR/portrait_link.png"
+				small="GFX_idea_link"
+			}
+		}
+	}
+}

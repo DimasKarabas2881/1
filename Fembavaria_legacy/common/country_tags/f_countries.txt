@@ -1,0 +1,4 @@
+BVR = "countries/fBavaria.txt"
+TYR = "countries/fTyrol.txt"
+PAT = "countries/pinkrussia.txt"
+FSC = "countries/fScan.txt"

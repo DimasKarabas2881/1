@@ -1,0 +1,28 @@
+﻿capital = 37
+
+set_research_slots = 4
+
+set_technology = {
+}
+
+set_politics = {
+	ruling_party = adorablex
+	elections_allowed = no
+}
+set_popularities = {
+	adorablex = 80
+	communism = 10
+	fascism = 5
+	democratic = 5
+}
+
+add_ideas = {
+	extensive_conscription
+	BVR_low
+}
+
+recruit_character = FSC_Ezreal
+recruit_character = FSC_bune
+
+set_stability = 0.60
+set_war_support = 0.55

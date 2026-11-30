@@ -1,0 +1,20 @@
+﻿
+air_wings = {
+	52 = { 	
+		small_plane_airframe_0 = {
+			owner = "BVR" 
+			amount = 100
+			version_name = "Socks"
+		}
+		small_plane_airframe_0 = {
+			owner = "BVR" 
+			amount = 87
+			version_name = "Socks"
+		}
+		small_plane_cas_airframe_0 = {
+			owner = "BVR" 
+			amount = 100
+			version_name = "Happiness"
+		}
+	}
+}

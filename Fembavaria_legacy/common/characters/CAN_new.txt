@@ -1,0 +1,15 @@
+characters={
+	CAN_edward_viii_anime={
+		name = "Edward VIII"
+		portraits={
+			civilian={
+				large="gfx/leaders/CAN/portrait_anime_edward.png"
+			}
+		}
+		country_leader={
+			ideology=cutenessology
+			traits={ twink }
+			expire="1965.1.1.1"
+		}
+	}
+}

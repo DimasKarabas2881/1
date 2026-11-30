@@ -1,0 +1,19 @@
+
+state={
+	id=1049
+	name="STATE_1049"
+	provinces={
+		6421 6594 9557 9572 11417 13116 
+	}
+	history={
+		owner = GER
+		buildings = {
+			infrastructure = 3
+		}
+		add_core_of = GER
+	}
+	manpower=500354
+	buildings_max_level_factor=1.000
+	state_category=town
+	local_supplies=0.000
+}

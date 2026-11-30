@@ -1,0 +1,53 @@
+﻿capital = 153
+
+set_research_slots = 3
+
+set_technology = {
+}
+
+set_politics = {
+	ruling_party = adorablex
+	last_election = "1935.10.27"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	adorablex = 100
+}
+
+add_ideas = {
+	limited_conscription
+	PAT_being_cute_is_hard_work
+}
+
+recruit_character = PAT_ivan
+recruit_character = PAT_doctor
+recruit_character = PAT_link
+recruit_character = PAT_gospel_beauty
+recruit_character = PAT_gospel_love
+recruit_character = PAT_gospel_hope
+recruit_character = PAT_gospel_diligence
+recruit_character = PAT_gospel_peace
+recruit_character = PAT_gospel_ambition
+recruit_character = PAT_gospel_lust
+recruit_character = PAT_gospel_greed
+recruit_character = PAT_gospel_death
+recruit_character = PAT_gospel_knowledge
+recruit_character = PAT_gospel_strength
+recruit_character = PAT_gospel_courage
+recruit_character = PAT_general1
+recruit_character = PAT_general2
+recruit_character = PAT_general3
+
+recruit_character = PAT_CUTE_TREE
+recruit_character = PAT_DIO
+recruit_character = PAT_FISHEYE
+recruit_character = PAT_HAKU
+recruit_character = PAT_KENJIROU
+recruit_character = PAT_RINGO
+recruit_character = PAT_STOLAS
+
+set_stability = 0.35
+set_war_support = 0.25
+
+
